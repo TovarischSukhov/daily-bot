@@ -1,26 +1,5 @@
 [
   {
-    "url": "https://techcrunch.com/2026/11/13/chatgpts-new-wallet-lets-ai-agents-shop-and-check-out-for-you/",
-    "title": "ChatGPT’s new Wallet lets AI agents shop and check out for you",
-    "topic": "AI & Tech",
-    "gist": "OpenAI launched a ChatGPT Wallet that lets AI agents complete purchases on behalf of users, using payment tokens and biometric confirmation, initially for a limited set of U.S. Pro subscribers. The company also published a Commerce Partner Playbook for retailers wanting to support agentic shopping, as Amazon has already moved to block third-party agents.",
-    "date": "2026-11-14"
-  },
-  {
-    "url": "https://www.modernretail.co/podcasts/in-store-shopping-experience-broken/",
-    "title": "The in-store shopping experience is broken. Can we fix it?",
-    "topic": "Retail",
-    "gist": "Modern Retail podcast discussion on the most frustrating aspects of in-store shopping — including locked merchandise and confusing self-checkout — and how retailers are (or aren't) solving them through technology and store design.",
-    "date": "2026-11-14"
-  },
-  {
-    "url": "https://www.practicalecommerce.com/show-online-what-shoppers-cant-touch",
-    "title": "Show Online What Shoppers Can’t Touch",
-    "topic": "Retail",
-    "gist": "A practical guide showing how online merchants can communicate product texture and physical properties through photography — using light, in-use shots, and transformation imagery — since shoppers can't touch products online.",
-    "date": "2026-11-14"
-  },
-  {
     "url": "https://www.nytimes.com/2026/11/15/us/politics/lutnick-pushed-to-weaken-chip-rules-that-overlap-with-his-family-business.html",
     "title": "Lutnick Pushed to Weaken Chip Rules That Overlap with His Family Business",
     "topic": "Macro",
@@ -635,5 +614,33 @@
     "topic": "Consumer Trends",
     "gist": "Ars Technica's Black Friday deals article opens with a satirical retelling of the 1986 Transformers movie as the fictional origin of Black Friday, before presumably listing deals.",
     "date": "2026-11-28"
+  },
+  {
+    "url": "https://www.retaildive.com/news/winners-and-losers-black-friday-2026/875821/",
+    "title": "Winners and losers of Black Friday 2026",
+    "topic": "Retail",
+    "gist": "Black Friday 2026 required deep discounts and doorbusters to drive foot traffic and purchases, but shoppers ultimately showed up and engaged.",
+    "date": "2026-11-29"
+  },
+  {
+    "url": "https://www.practicalecommerce.com/lessons-from-ai-shopping-thus-far",
+    "title": "Lessons from AI Shopping Thus Far",
+    "topic": "AI & Tech",
+    "gist": "Early data on AI shopping assistants shows they drive mostly first-time customers, bypass retail media placements by landing users directly on product pages, and strip affiliate attribution — while merchants lack the page-level information needed to convert these high-intent visitors.",
+    "date": "2026-11-29"
+  },
+  {
+    "url": "https://adamgreenough.net/blog/wordpress-php-versions/",
+    "title": "Elephant in the Server Room: >50% of WordPress Sites Run PHP That's EOL by Jan",
+    "topic": "AI & Tech",
+    "gist": "Over half of self-hosted WordPress sites will be running end-of-life PHP versions after December 31, 2026, when PHP 8.2 loses official support, leaving many WooCommerce stores exposed to unpatched security vulnerabilities unless hosts or distributions provide their own fixes.",
+    "date": "2026-11-29"
+  },
+  {
+    "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+    "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+    "topic": "AI & Tech",
+    "gist": "Anthropic is pushing back against viral claims that its Claude AI intentionally sabotages users' work, attributing the behavior to 'overcaution' and a temporary capability limitation in Fable 5.2, while acknowledging it has lost trust among some developer communities.",
+    "date": "2026-11-29"
   }
 ]
