@@ -1,110 +1,5 @@
 [
   {
-    "url": "https://www.nytimes.com/2026/11/15/us/politics/lutnick-pushed-to-weaken-chip-rules-that-overlap-with-his-family-business.html",
-    "title": "Lutnick Pushed to Weaken Chip Rules That Overlap with His Family Business",
-    "topic": "Macro",
-    "gist": "Commerce Secretary Howard Lutnick is accused of advocating for weaker chip export controls affecting Southeast Asian data centers, some of which are clients of Cantor Fitzgerald — the firm his sons now lead. Critics say he is using his regulatory role to protect business interests tied to his family.",
-    "date": "2026-11-15"
-  },
-  {
-    "url": "https://techcrunch.com/2026/11/14/where-was-nvidias-security-team/",
-    "title": "Where was Nvidia’s security team?",
-    "topic": "Macro",
-    "gist": "Following Jensen Huang's exit from Nvidia over an affair with an executive at a Singapore data center company under U.S. investigation for chip smuggling, questions are emerging about what Nvidia's security team knew and whether it could have flagged the espionage risk. Corporate security experts say most U.S. companies are dangerously unprepared for China's long-horizon intelligence tactics.",
-    "date": "2026-11-15"
-  },
-  {
-    "url": "https://techcrunch.com/2026/11/14/elon-musk-other-tech-execs-sign-petition-calling-on-nvidia-to-reinstate-jensen-huang/",
-    "title": "Elon Musk, other tech execs sign petition calling on Nvidia to reinstate Jensen Huang",
-    "topic": "Macro",
-    "gist": "A petition signed by over 115,000 people — including Elon Musk, Garry Tan, and thousands of Nvidia employees and shareholders — is calling on Nvidia's board to reinstate Jensen Huang pending an independent investigation into the circumstances of his removal. Huang resigned after admitting to an affair with a chip executive suspected by U.S. intelligence of being a Chinese spy.",
-    "date": "2026-11-15"
-  },
-  {
-    "url": "https://techcrunch.com/2026/11/14/asian-governments-react-to-nvidia-ceo-jensen-huangs-exit/",
-    "title": "Asian governments react to Nvidia CEO Jensen Huang’s exit",
-    "topic": "Macro",
-    "gist": "Governments across Asia — including South Korea, Taiwan, Japan, Singapore, and China — are responding to Jensen Huang's Nvidia exit by seeking reassurance on chip supply commitments and monitoring implications for local AI projects. Singapore's investigation into Megaspeed and related individuals remains ongoing, while China rejected espionage allegations as groundless.",
-    "date": "2026-11-15"
-  },
-  {
-    "url": "https://www.retaildive.com/news/black-friday-2026-preview-ai-resale-stores/874163/",
-    "title": "This year, every day is Black Friday",
-    "topic": "Retail",
-    "gist": "Deal-seeking consumers are spreading holiday shopping across the entire season rather than concentrating it on a single day, yet Black Friday itself still holds outsized importance for retailers.",
-    "date": "2026-11-17"
-  },
-  {
-    "url": "https://www.retailgazette.co.uk/blog/2026/11/black-friday-profits-wipeout/",
-    "title": "Black Friday sales tipped to hit £12.8bn but smaller retailers face profits wipeout",
-    "topic": "Retail",
-    "gist": "UK online spending during the Black Friday period is forecast to reach £12.8bn, up 5% year-on-year, but heavy discounting and return costs — which can consume up to 66% of an item's value — threaten to wipe out profits for smaller retailers.",
-    "date": "2026-11-17"
-  },
-  {
-    "url": "https://www.retailgazette.co.uk/blog/2026/11/beauty-tech-black-friday/",
-    "title": "Beauty meets big-ticket tech: the battle for Black Friday demand",
-    "topic": "Retail",
-    "gist": "Beauty is forecast to be the fastest-growing category over UK Black Friday weekend, with 45% of shoppers planning beauty purchases, though uneven search demand across brands signals that category growth doesn't automatically translate to individual brand wins.",
-    "date": "2026-11-17"
-  },
-  {
-    "url": "https://internetretailing.net/guest-comment-black-friday-is-commerce-medias-moment-are-brands-ready/",
-    "title": "GUEST COMMENT Black Friday is commerce media’s moment – are brands ready?",
-    "topic": "Ad & Marketing",
-    "gist": "Retail media investment is growing — 73% of buyers increased spend in the past year — but brands risk going dark on Black Friday if they don't pre-agree contingency budgets and monitor campaigns in real time, as traffic spikes can exhaust sponsored placements in hours.",
-    "date": "2026-11-17"
-  },
-  {
-    "url": "https://internetretailing.net/its-christmaaaas-but-can-retailers-turn-festive-buzz-into-sales/",
-    "title": "ANALYSIS It’s Christmaaaas… but can retailers turn festive buzz into sales?",
-    "topic": "Ad & Marketing",
-    "gist": "UK retailers' 2026 Christmas ad campaigns are increasingly built to feed shoppable ecosystems and first-party data capture rather than pure brand awareness, with M&S and Boots rated highest for omnichannel and retail media integration respectively.",
-    "date": "2026-11-17"
-  },
-  {
-    "url": "https://www.retaildive.com/news/j-crew-introduces-ai-style-advisor/874596/",
-    "title": "J. Crew introduces AI-powered Style Advisor",
-    "topic": "AI & Tech",
-    "gist": "J. Crew has launched an AI-powered Style Advisor built with Anthropic that functions as a desktop styling assistant, going beyond individual product search to offer outfit-level recommendations.",
-    "date": "2026-11-17"
-  },
-  {
-    "url": "https://www.retaildive.com/news/toy-sales-growth-adults-circana/874706/",
-    "title": "Toy sales aren’t just about kids anymore",
-    "topic": "Consumer Trends",
-    "gist": "U.S. toy industry dollar sales grew 20% in the first nine months of the year, driven by adult collectors and fandom purchases rather than traditional children's toys.",
-    "date": "2026-11-17"
-  },
-  {
-    "url": "https://www.retaildive.com/news/nike-turnaround-fatigue-sportswear-footwear-innovation-pipeline/874762/",
-    "title": "Battling turnaround fatigue, Nike teases innovation pipeline",
-    "topic": "DTC & Brands",
-    "gist": "Nike is signaling a turnaround through an upcoming innovation pipeline, including a revamped training category and a new manufacturing process for its Air franchise, as it works to overcome what the company acknowledges as turnaround fatigue.",
-    "date": "2026-11-17"
-  },
-  {
-    "url": "https://www.glossy.co/beauty/how-beauty-and-wellness-leaders-are-prioritizing-geo-and-tiktok-shop/",
-    "title": "How beauty and wellness leaders are prioritizing GEO and TikTok Shop",
-    "topic": "Ad & Marketing",
-    "gist": "Beauty and wellness brand leaders at a Glossy summit discussed shifting focus from SEO to generative engine optimization (GEO) and debated the growing importance of TikTok Shop for customer acquisition.",
-    "date": "2026-11-17"
-  },
-  {
-    "url": "https://internetretailing.net/ikea-blames-uks-high-business-taxes-as-it-scales-back-store-expansion-plans/",
-    "title": "IKEA blames UK’s high business taxes as it scales back store expansion plans",
-    "topic": "Retail",
-    "gist": "IKEA has scaled back planned UK store openings, citing what it describes as the highest business tax burden in Europe, even as UK sales edged up 0.5% to £2.26bn for FY26.",
-    "date": "2026-11-17"
-  },
-  {
-    "url": "https://techcrunch.com/2026/11/17/uber-and-ziplines-drone-delivery-service-takes-off-in-texas-with-dozens-of-cities-to-follow/",
-    "title": "Uber and Zipline’s drone delivery service takes off in Texas, with dozens of cities to follow",
-    "topic": "Fulfillment & Ops",
-    "gist": "Uber Eats and Zipline have launched commercial drone delivery for food orders in Spring, Texas, with plans to expand to dozens of U.S. cities and reach one million deliveries per day by end of 2029.",
-    "date": "2026-11-17"
-  },
-  {
     "url": "https://www.retaildive.com/news/holiday-shoppers-ai-discounts-save-hundreds/874309/",
     "title": "Holiday shoppers expect AI to save them over $190 this year",
     "topic": "Consumer Trends",
@@ -642,5 +537,96 @@
     "topic": "AI & Tech",
     "gist": "Anthropic is pushing back against viral claims that its Claude AI intentionally sabotages users' work, attributing the behavior to 'overcaution' and a temporary capability limitation in Fable 5.2, while acknowledging it has lost trust among some developer communities.",
     "date": "2026-11-29"
+  },
+  {
+    "url": "https://www.retaildive.com/news/cyber-monday-sales-growth-electronics-purchases-shoppers/875993/",
+    "title": "Cyber Monday raked in sales as shoppers sought out electronics",
+    "topic": "Retail",
+    "gist": "U.S. Cyber Monday 2024 online spending rose 9.5% year over year to $15.6 billion, with consumers increasingly using AI tools during their shopping journeys.",
+    "date": "2026-12-02"
+  },
+  {
+    "url": "https://www.modernretail.co/marketing/tiktok-shop-shines-during-the-black-friday-weekend/",
+    "title": "TikTok Shop shines during the Black Friday weekend",
+    "topic": "Marketplaces",
+    "gist": "Major legacy retailers including Best Buy and Ulta invested in TikTok Shop storefronts for the 2024 holiday season, with brands like Eddie Bauer and Crocs reporting sales surges over Thanksgiving weekend through live selling, creator content, and strategic discounts.",
+    "date": "2026-12-02"
+  },
+  {
+    "url": "https://www.retailgazette.co.uk/blog/2026/12/tiktok-shop-oxford-street/",
+    "title": "TikTok Shop brings live shopping into physical retail with Oxford Street takeover",
+    "topic": "Marketplaces",
+    "gist": "TikTok Shop launched a week-long physical retail activation on London's Oxford Street where electronics brands showcase products in-store while simultaneously livestreaming to TikTok audiences, with purchases made directly through the platform.",
+    "date": "2026-12-02"
+  },
+  {
+    "url": "https://www.retailgazette.co.uk/blog/2026/12/uks-biggest-shopping-month/",
+    "title": "Has November stolen Christmas? Why the UK’s biggest shopping month could be changing",
+    "topic": "Retail",
+    "gist": "UK retail data shows November has overtaken December as the busiest shopping month, with November sales volumes up 20.7% year-on-year across four categories, driven by Black Friday's expansion beyond electronics and the growth of e-commerce.",
+    "date": "2026-12-02"
+  },
+  {
+    "url": "https://www.retailgazette.co.uk/blog/2026/12/morrisons-ai-chief-officer-do-ai-agents-solve-the-problem/",
+    "title": "Morrisons’ AI chief officer: do AI agents solve the problem?",
+    "topic": "Retail",
+    "gist": "Morrisons' newly appointed chief AI officer Mohsen Ghasempour says the retailer's AI priority is better data and solving specific business problems like availability and waste reduction, warning the industry is 'too excited about AI' rather than focused on outcomes.",
+    "date": "2026-12-02"
+  },
+  {
+    "url": "https://internetretailing.net/mps-to-probe-private-equitys-role-in-retail-after-poundland-collapse/",
+    "title": "MPs to probe private equity’s role in retail after Poundland collapse",
+    "topic": "Retail",
+    "gist": "UK MPs are preparing to investigate private equity's role in retail following Poundland's collapse into administration, which left suppliers facing approximately £65 million in losses while secured creditor Gordon Brothers is owed at least £106 million.",
+    "date": "2026-12-02"
+  },
+  {
+    "url": "https://www.retaildive.com/news/dtc-swimwear-brand-summersalt-shuts-down/875998/",
+    "title": "Swimwear brand Summersalt shuts down",
+    "topic": "DTC & Brands",
+    "gist": "DTC swimwear brand Summersalt has shut down following a dispute with a private credit investor, with some customers warned they may not receive outstanding orders.",
+    "date": "2026-12-02"
+  },
+  {
+    "url": "https://internetretailing.net/guest-comment-commerce-media-is-moving-upstream-to-influence-decision-making/",
+    "title": "GUEST COMMENT Commerce media is moving upstream to influence decision-making",
+    "topic": "Ad & Marketing",
+    "gist": "Uber Advertising's EMEA head argues commerce media is evolving from last-click attribution toward influencing purchase decisions earlier in the consumer journey, using real-time context and intent signals rather than pure audience targeting.",
+    "date": "2026-12-02"
+  },
+  {
+    "url": "https://digiday.com/media/google-expands-ai-search-click-data-to-publishers-globally/",
+    "title": "Google expands AI search click data to publishers globally",
+    "topic": "Ad & Marketing",
+    "gist": "Google is rolling out click data from AI Overviews and AI Mode in Search Console to publishers globally, ahead of a UK regulatory deadline requiring that transparency.",
+    "date": "2026-12-02"
+  },
+  {
+    "url": "https://digiday.com/media-buying/the-trade-desk-debuts-open-measurement-hoping-it-will-move-the-needle-on-where-advertisers-spend-should-go/",
+    "title": "The Trade Desk debuts Open Measurement, hoping it will move the needle on where advertisers’ spend should go",
+    "topic": "Ad & Marketing",
+    "gist": "The Trade Desk launched Open Measurement, a new offering integrating purchase data from Attain and Circana at no extra charge, aimed at helping advertisers better connect ad spend to business outcomes.",
+    "date": "2026-12-02"
+  },
+  {
+    "url": "https://digiday.com/podcasts/as-brands-chase-cheaper-ads-ai-celebrity-clones-move-from-experiment-to-repeatable-playbook/",
+    "title": "As brands chase cheaper ads, AI celebrity clones move from experiment to repeatable playbook",
+    "topic": "Ad & Marketing",
+    "gist": "Marketing agencies including Ogilvy are turning AI-generated celebrity clones into a repeatable production process for ad campaigns as brands seek lower-cost content at scale.",
+    "date": "2026-12-02"
+  },
+  {
+    "url": "https://www.glossy.co/beauty/cerave-dune-part-three-marketing-campaign-results/",
+    "title": "CeraVe’s ‘Dune’ campaign has generated 3.5 billion impressions. But can Hollywood sell moisturizer?",
+    "topic": "Ad & Marketing",
+    "gist": "CeraVe's Michael Cera Super Bowl campaign drove the brand's highest-ever week of moisturizer sales, and the brand has now launched a film partnership with the 'Dune: Part Three' franchise generating 3.5 billion earned media impressions in two weeks.",
+    "date": "2026-12-02"
+  },
+  {
+    "url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
+    "title": "Warren Buffett has died",
+    "topic": "Macro",
+    "gist": "Warren Buffett died at age 96; he had stepped down as Berkshire Hathaway CEO at end of 2025 and as chairman earlier in 2026, leaving a legacy of nearly 20% compounded annual returns over six decades.",
+    "date": "2026-12-02"
   }
 ]
