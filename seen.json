@@ -1,61 +1,5 @@
 [
   {
-    "url": "https://digiday.com/marketing/in-graphic-detail-welcome-to-the-agentic-commerce-quarter/",
-    "title": "In Graphic Detail: Welcome to the agentic commerce quarter",
-    "topic": "Marketplaces",
-    "gist": "AI-powered shopping agents are moving from experiment to infrastructure: OpenAI launched a ChatGPT wallet for agent purchases, Google is rolling out checkout via AI Mode in Canada, Walmart added agent spending caps, and Bain estimates one in four shoppers plan to start holiday shopping on an AI platform.",
-    "date": "2026-11-19"
-  },
-  {
-    "url": "https://stratechery.com/2026/an-interview-with-eric-seufert-about-agentic-commerce/",
-    "title": "An Interview With Eric Seufert About Agentic Commerce",
-    "topic": "AI & Tech",
-    "gist": "Paywalled Stratechery interview with Eric Seufert on agentic commerce, touching on why advertising may win in the agent era and what it means for retailers to cater to AI agents rather than human browsers.",
-    "date": "2026-11-19"
-  },
-  {
-    "url": "https://modernretail.co.uk/the-ai-agent-boom-is-creating-a-new-product-data-challenge-for-retailers/",
-    "title": "The AI agent boom is creating a new product data challenge for retailers",
-    "topic": "Retail",
-    "gist": "A whitepaper from Akeneo warns that deploying multiple AI agents across the product lifecycle is fundamentally different from deploying one, and that competitive advantage will come not from the agents themselves but from having governed, structured, and trustworthy product data underneath them.",
-    "date": "2026-11-19"
-  },
-  {
-    "url": "https://www.retaildive.com/news/target-ai-shopping-assistant-drives-sales-q3/875106/",
-    "title": "Target’s AI shopping assistant is driving sales",
-    "topic": "Retail",
-    "gist": "Target's CEO says its beta AI shopping assistant, Ask Target, is showing early signs of driving sales in initial testing.",
-    "date": "2026-11-19"
-  },
-  {
-    "url": "https://www.retaildive.com/news/home-depot-lowes-digital-sales-boost-q3-ecommerce/875054/",
-    "title": "E-commerce boosts Home Depot, Lowe’s in Q3",
-    "topic": "Retail",
-    "gist": "Home Depot and Lowe's both reported double-digit e-commerce growth in Q3, crediting continued investments in their digital shopping experiences.",
-    "date": "2026-11-19"
-  },
-  {
-    "url": "https://www.retaildive.com/news/traffic-recovery-tj-maxx-marshalls-boost-tjx-q3/875025/",
-    "title": "Traffic recovery at T.J. Maxx, Marshalls boost TJX in Q3 as pressures mount",
-    "topic": "Retail",
-    "gist": "TJX (T.J. Maxx, Marshalls) posted modest Q3 gains on recovering store traffic, but faces mounting competition from resale platforms, department store promotions, and Ross.",
-    "date": "2026-11-19"
-  },
-  {
-    "url": "https://www.retaildive.com/news/economic-optimism-plunges-lowest-level-great-recession-gallup-inflation/875058/",
-    "title": "Economic optimism plunges to lowest level since Great Recession",
-    "topic": "Macro",
-    "gist": "Gallup data shows public economic optimism has fallen to its lowest level since the Great Recession, with consumer perception increasingly diverging from GDP since the 2022 inflation spike.",
-    "date": "2026-11-19"
-  },
-  {
-    "url": "https://techcrunch.com/2026/11/18/satya-nadella-predicts-ai-agents-will-reshuffle-the-economics-of-the-web/",
-    "title": "Satya Nadella predicts AI agents will reshuffle the economics of the web",
-    "topic": "AI & Tech",
-    "gist": "Microsoft CEO Satya Nadella argued at DealBook that the rise of AI agents will reshuffle internet economics, shifting revenue models from ad-driven human traffic toward transactional payments, and that platforms like Amazon blocking agents risk ceding ground to those that embrace them.",
-    "date": "2026-11-19"
-  },
-  {
     "url": "https://www.retaildive.com/news/walmart-ecommerce-boom-fulfillment-speed-q3-earnings/875166/",
     "title": "Walmart’s e-commerce boom driven by fulfillment speed",
     "topic": "Retail",
@@ -607,5 +551,61 @@
     "topic": "Fulfillment & Ops",
     "gist": "A tour of Amazon's 500,000 sq ft Dartford fulfilment centre — its largest in Europe — shows how 5,000 robots, AI-driven picking systems, and a workforce scaling to 16,000 at peak allow orders to be dispatched within hours of placement.",
     "date": "2026-12-03"
+  },
+  {
+    "url": "https://digiday.com/marketing/as-ai-shopping-assistants-multiply-retailers-race-to-take-back-the-purchase-funnel/",
+    "title": "As AI shopping assistants multiply, retailers race to take back the purchase funnel",
+    "topic": "Retail",
+    "gist": "Target, Sephora, Instacart and others are launching proprietary in-app AI shopping assistants to retain visibility into shopper behavior as third-party agents like ChatGPT and Meta's Muse increasingly intercept the purchase funnel.",
+    "date": "2026-12-04"
+  },
+  {
+    "url": "https://www.retaildive.com/news/ai-power-shoppers-retail-strategy/876178/",
+    "title": "AI power shoppers will remain scant in 2027, but that’s not stopping retailers",
+    "topic": "Retail",
+    "gist": "A new study finds that autonomous AI purchasing agents will appeal to only a small share of consumers by 2027, yet retailers are already building infrastructure to serve them.",
+    "date": "2026-12-04"
+  },
+  {
+    "url": "https://www.retaildive.com/news/destination-xl-joins-metas-muse-ai-shopping/875782/",
+    "title": "Destination XL joins Meta’s Muse as shoppers shift to AI",
+    "topic": "Marketplaces",
+    "gist": "DXL (Destination XL) has joined Meta's Muse AI shopping platform, with its SVP of technology citing that plus-size shoppers are actively turning to AI tools to find clothes that fit.",
+    "date": "2026-12-04"
+  },
+  {
+    "url": "https://internetretailing.net/social-commerce-boom-forces-retailers-to-rethink-the-festive-path-to-purchase/",
+    "title": "Social commerce boom forces retailers to rethink the festive path to purchase",
+    "topic": "Consumer Trends",
+    "gist": "UK data shows social-commerce gifting search interest rose 457% year-on-year during Christmas 2025, with consumers increasingly discovering products on social, researching via AI or search, and purchasing through a separate channel entirely.",
+    "date": "2026-12-04"
+  },
+  {
+    "url": "https://digiday.com/sponsored/why-the-post-click-experience-is-performance-marketings-next-frontier/",
+    "title": "Why the post-click experience is performance marketing’s next frontier",
+    "topic": "Ad & Marketing",
+    "gist": "The article argues that AI now enables brand websites to adapt in real time to individual visitors, turning the post-click landing experience into an extension of media optimization rather than a static endpoint.",
+    "date": "2026-12-04"
+  },
+  {
+    "url": "https://digiday.com/media/what-2026s-holiday-campaigns-reveal-about-the-future-of-creator-marketing/",
+    "title": "What 2026’s holiday campaigns reveal about the future of creator marketing",
+    "topic": "Ad & Marketing",
+    "gist": "Brands are extending creator marketing across the full holiday quarter and demanding single partnerships deliver multiple functions — from awareness to affiliate sales to paid media creative — as AI shifts how shoppers discover products.",
+    "date": "2026-12-04"
+  },
+  {
+    "url": "https://www.retaildive.com/news/victorias-secret-shuts-down-adore-me/876246/",
+    "title": "Victoria’s Secret & Co. will shut down Adore Me next year",
+    "topic": "DTC & Brands",
+    "gist": "Victoria's Secret & Co. announced it will shut down DTC lingerie brand Adore Me next year, four years after acquiring it for approximately $400 million.",
+    "date": "2026-12-04"
+  },
+  {
+    "url": "https://www.glossy.co/beauty/ulta-beauty-signs-on-as-the-nfls-first-exclusive-beauty-retail-partner/",
+    "title": "Ulta Beauty signs on as the NFL’s first exclusive beauty retail partner",
+    "topic": "DTC & Brands",
+    "gist": "Ulta Beauty announced it will become the NFL's first and exclusive official beauty retail partner, its largest sports league deal to date, framed as a way to deepen brand relevance at the intersection of beauty, wellness, and sports culture.",
+    "date": "2026-12-04"
   }
 ]
