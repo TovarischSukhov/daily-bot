@@ -1,40 +1,5 @@
 [
   {
-    "url": "https://www.bloomberg.com/news/articles/2026-11-18/jellycats-squishmallows-and-lego-sets-for-adults-drive-holiday-traffic",
-    "title": "Adult-only households accounted for 55% of toy sales in the first half of 2026",
-    "topic": "Consumer Trends",
-    "gist": "Adult-only households now account for 55% of toy sales in the first half of 2026, driven by products like Jellycats, Squishmallows, and Lego sets marketed to grown-ups.",
-    "date": "2026-11-21"
-  },
-  {
-    "url": "https://www.retaildive.com/news/container-store-neighborhood-intelligence-cybersecurity-incident/875342/",
-    "title": "The Container Store is back online after cybersecurity incident",
-    "topic": "Retail",
-    "gist": "The Container Store has come back online following a cybersecurity incident, with the company stating that customer financial data was not compromised.",
-    "date": "2026-11-21"
-  },
-  {
-    "url": "https://www.retaildive.com/news/old-navy-recovery-gap-shines-q3-earnings-warm-weather/875291/",
-    "title": "Warm weather thwarts Old Navy recovery, as Gap continues to shine",
-    "topic": "DTC & Brands",
-    "gist": "Old Navy's recovery stalled due to warm weather hurting seasonal apparel sales, while Gap brand posted its 12th consecutive quarter of comparable sales growth.",
-    "date": "2026-11-21"
-  },
-  {
-    "url": "https://www.retaildive.com/news/vuori-exec-ceo-athleta-sales-declines-q3-earnings/875279/",
-    "title": "Vuori exec to lead struggling Athleta",
-    "topic": "DTC & Brands",
-    "gist": "Ashley Kechter, a veteran of Vuori, Fabletics, and Gap Inc., has been appointed to lead Athleta, which recently reported another quarter of double-digit sales declines.",
-    "date": "2026-11-21"
-  },
-  {
-    "url": "https://www.retaildive.com/news/nyc-surveillance-pricing-ban-fabfitfun-walmart/875277/",
-    "title": "The Weekly Closeout: NYC bans surveillance pricing, FabFitFun lands in Walmart",
-    "topic": "Retail",
-    "gist": "New York City has banned surveillance pricing — the practice of using personal data to set individualized prices — while FabFitFun is expanding into 3,000 Walmart stores with a physical beauty box offering.",
-    "date": "2026-11-21"
-  },
-  {
     "url": "https://www.pandex.io",
     "title": "Pandex – Official European Law for AI Agents, over MCP",
     "topic": "AI & Tech",
@@ -551,5 +516,19 @@
     "topic": "DTC & Brands",
     "gist": "DTC menswear brand Rhone has appointed its first president, a Tom Ford Fashion alum, while new Trump administration tariffs are adding fresh cost pressure on apparel retailers.",
     "date": "2026-12-05"
+  },
+  {
+    "url": "https://www.practicalecommerce.com/ai-agents-blur-ecommerce-authorization",
+    "title": "AI Agents Blur Ecommerce Authorization",
+    "topic": "AI & Tech",
+    "gist": "As AI shopping agents begin executing purchases autonomously, a gap emerges between authentication (is the agent real?) and authorization (did the shopper actually approve this specific purchase?) — leaving merchants exposed to a new class of chargebacks and disputes where the evidence trail may sit with the AI provider, not the merchant.",
+    "date": "2026-12-06"
+  },
+  {
+    "url": "https://twitter.com/ns123abc/status/2128911006709457268",
+    "title": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off ONE DAY",
+    "topic": "AI & Tech",
+    "gist": "OpenAI's CFO acknowledged that the widely reported '$3B ad run rate' figure was extrapolated by annualizing a single day of revenue — Cyber Monday.",
+    "date": "2026-12-06"
   }
 ]
