@@ -1,68 +1,5 @@
 [
   {
-    "url": "https://www.retaildive.com/news/kohls-turns-corner-q3-sephora-falls/875593/",
-    "title": "Kohl’s turns a corner in Q3, no thanks to Sephora",
-    "topic": "Retail",
-    "gist": "Kohl's posted its first positive comparable sales in several quarters, driven by private label strength and store upgrades rather than its Sephora partnership.",
-    "date": "2026-11-24"
-  },
-  {
-    "url": "https://www.retaildive.com/news/dollar-tree-q3-holiday-shoppers-buy-closer-to-need/875619/",
-    "title": "Dollar Tree predicts holiday shoppers will ‘buy closer to need’",
-    "topic": "Consumer Trends",
-    "gist": "Dollar Tree's Q3 revenue grew nearly 7%, with traffic increases outpacing ticket size, and the company expects holiday shoppers to delay purchases until closer to their point of need.",
-    "date": "2026-11-24"
-  },
-  {
-    "url": "https://www.retaildive.com/news/black-friday-retailers-tech-outages-ai/875541/",
-    "title": "Retailers brace for Black Friday after widespread tech outages",
-    "topic": "Retail",
-    "gist": "Retailers heading into Black Friday and Cyber Week are facing added pressure after a series of high-profile tech outages across industries raised new concerns about e-commerce infrastructure resilience.",
-    "date": "2026-11-24"
-  },
-  {
-    "url": "https://digiday.com/marketing/walmart-is-letting-metas-muse-shop-its-shelves-but-on-its-own-terms/",
-    "title": "Walmart is letting Meta’s Muse shop its shelves — but on its own terms",
-    "topic": "Marketplaces",
-    "gist": "Walmart is launching a controlled connector for Meta's Muse AI shopping agent, giving the AI defined access to its e-commerce infrastructure while Walmart sets the guardrails — timed to go live before Black Friday.",
-    "date": "2026-11-24"
-  },
-  {
-    "url": "https://digiday.com/marketing/amazon-is-buying-chatgpt-ads-while-blocking-openai-crawlers/",
-    "title": "Amazon is buying ChatGPT ads while blocking OpenAI crawlers",
-    "topic": "Marketplaces",
-    "gist": "Amazon is running Black Friday ads inside ChatGPT while simultaneously blocking OpenAI's crawlers from indexing its own site — paying for reach on a platform it refuses to let study its catalog.",
-    "date": "2026-11-24"
-  },
-  {
-    "url": "https://www.glossy.co/beauty/how-dibs-beauty-uses-heat-maps-to-optimize-its-ulta-beauty-presence/",
-    "title": "How Dibs Beauty uses heat maps to optimize its Ulta Beauty presence",
-    "topic": "DTC & Brands",
-    "gist": "Dibs Beauty uses heat maps tracking individual product sales by shelf position and U.S. region down to county level to optimize its Ulta Beauty endcap placement, achieving at least double-digit cost-efficiency gains.",
-    "date": "2026-11-24"
-  },
-  {
-    "url": "https://modernretail.co.uk/ai-influences-ai-active-uk-shoppers-purchases-but-three-in-five-buy-elsewhere/",
-    "title": "AI influences AI-active UK shoppers’ purchases, but three in five buy elsewhere",
-    "topic": "Consumer Trends",
-    "gist": "A survey of 967 AI-active UK shoppers found 95% have bought an AI-recommended product, but only 27% completed the purchase via a direct AI link — 60% left to search separately, check prices, or visit a retailer site before buying.",
-    "date": "2026-11-24"
-  },
-  {
-    "url": "https://modernretail.co.uk/artificial-urgency-why-you-cant-ai-your-way-out-of-broken-retail-operations/",
-    "title": "Artificial urgency: Why you can’t AI your way out of broken retail operations",
-    "topic": "Retail",
-    "gist": "A report from PMC and Retail Economics argues that layering AI onto fragmented legacy infrastructure accelerates failure rather than fixing it, estimating UK retailers need £25bn in core modernization before AI investment can deliver.",
-    "date": "2026-11-24"
-  },
-  {
-    "url": "https://www.retaildive.com/news/black-friday-cyber-monday-shopping-projected-to-slip/875473/",
-    "title": "Black Friday, Cyber Monday shopping projected to slip",
-    "topic": "Retail",
-    "gist": "The National Retail Federation projects Black Friday and Cyber Monday spending will dip as extended early sales events pull holiday purchases forward, spreading the season rather than concentrating it.",
-    "date": "2026-11-24"
-  },
-  {
     "url": "https://www.retaildive.com/news/shein-to-pay-100m-in-ftc-settlement-over-deceptive-practices-claims/875748/",
     "title": "Shein to pay $100M in FTC settlement over deceptive practices claims",
     "topic": "Retail",
@@ -670,5 +607,82 @@
     "topic": "DTC & Brands",
     "gist": "Skin-care brand KraveBeauty partnered with Amika, Vestiaire Collective, and other brands for a two-day New York pop-up designed to sell excess inventory and divert over $1 million in products from waste.",
     "date": "2026-12-08"
+  },
+  {
+    "url": "https://www.retaildive.com/news/lululemon-ceo-outlines-strategy-reset-year/876823/",
+    "title": "Lululemon CEO outlines ‘reset year’",
+    "topic": "Retail",
+    "gist": "New Lululemon CEO Heidi O'Neill described 2026 as a 'reset year,' calling the brand's product problems structural and systemic, and announcing a plan to cut SKUs significantly.",
+    "date": "2026-12-09"
+  },
+  {
+    "url": "https://www.retailgazette.co.uk/blog/2026/12/lululemon-to-exit-footwear/",
+    "title": "Lululemon to exit footwear as operating profit falls 39%",
+    "topic": "Retail",
+    "gist": "Lululemon is exiting footwear by H1 2027 after operating income dropped 39% and revenue fell 9% in Q3, with Americas comparable sales down 19%; the new CEO is concentrating investment on categories where the brand has a clear competitive edge.",
+    "date": "2026-12-09"
+  },
+  {
+    "url": "https://www.retaildive.com/news/lululemon-exits-footwear-q3-sales-plummet/876752/",
+    "title": "Lululemon plots footwear exit as revenue plummets 9%",
+    "topic": "Retail",
+    "gist": "Lululemon cut its annual revenue outlook for the third time this year and now expects holiday-quarter revenue to fall up to 17%, as it moves to exit footwear and refocus on core apparel.",
+    "date": "2026-12-09"
+  },
+  {
+    "url": "https://www.retaildive.com/news/ai-influenced-spending-cyber-week-holiday-retail/876674/",
+    "title": "AI influenced nearly $1 in $4 spent during Cyber Week",
+    "topic": "Consumer Trends",
+    "gist": "Salesforce data shows AI influenced nearly 25% of spending during Cyber Week 2026, with shoppers who used AI tools spending more than those who did not.",
+    "date": "2026-12-09"
+  },
+  {
+    "url": "https://internetretailing.net/consumer-enthusiasm-for-retail-ai-wanes-despite-growing-investment-from-retailers/",
+    "title": "Consumer enthusiasm for retail AI wanes despite growing investment from retailers",
+    "topic": "Consumer Trends",
+    "gist": "New research from Quickfire Digital shows consumer interest in retail AI features has fallen across the board — interest in AI chat nearly halved and in personalized recommendations dropped from 24% to 13% — even as 34% of retailers plan further AI adoption for revenue growth; the article also cites ob.session research finding that agent-recommended products were out of stock 65% of the time.",
+    "date": "2026-12-09"
+  },
+  {
+    "url": "https://www.retaildive.com/news/amazons-same-day-delivery-with-fresh-groceries-now-available-in-3000-plus/876813/",
+    "title": "Amazon’s same-day delivery with fresh groceries now available in 3,000-plus cities and towns",
+    "topic": "Fulfillment & Ops",
+    "gist": "Amazon has expanded its same-day delivery service for fresh groceries to more than 3,000 cities and towns in the US, adding a dedicated Grocery tab to its app and website.",
+    "date": "2026-12-09"
+  },
+  {
+    "url": "https://internetretailing.net/black-friday-fails-to-deliver-as-uk-retail-sales-fall-flat-in-november/",
+    "title": "Black Friday fails to deliver as UK retail sales fall flat in November",
+    "topic": "Retail",
+    "gist": "UK retail sales rose just 0.6% year-on-year in November 2026 — below inflation — with non-food in-store sales down 2.6%, while online non-food sales grew 0.8% and online penetration of non-food hit 45.3%, up from 44.6% a year earlier.",
+    "date": "2026-12-09"
+  },
+  {
+    "url": "https://www.retailgazette.co.uk/blog/2026/12/under-16-social-media-ban/",
+    "title": "What the UK’s under-16 social media ban could mean for retailers",
+    "topic": "Ad & Marketing",
+    "gist": "The UK's planned social media ban for under-16s from May 2027 could erode influencer campaign reach and audience data for retailers targeting younger shoppers, with experts recommending brands audit creator audience age breakdowns and rethink in-store and owned-channel discovery.",
+    "date": "2026-12-09"
+  },
+  {
+    "url": "https://www.modernretail.co/retailers/grand-theft-auto-vis-in-game-fashion-is-sparking-real-life-influence/",
+    "title": "Grand Theft Auto VI’s in-game fashion is sparking real-life influence",
+    "topic": "Consumer Trends",
+    "gist": "GTA VI, which generated nearly $4 billion in its first days, is driving real-world fashion influence through its highly detailed in-game characters and environments, creating a new cultural crossover between gaming and retail.",
+    "date": "2026-12-09"
+  },
+  {
+    "url": "https://digiday.com/media-buying/openai-is-paying-advertisers-to-help-chatgpt-ads-hit-its-first-year-numbers/",
+    "title": "OpenAI is paying advertisers to help ChatGPT Ads hit its first year numbers",
+    "topic": "Ad & Marketing",
+    "gist": "OpenAI is offering advertisers incentive packages worth up to $300,000 per brand to buy ChatGPT ads before year-end, as the company races to hit its first annual advertising revenue targets.",
+    "date": "2026-12-09"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
+    "title": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
+    "topic": "Marketplaces",
+    "gist": "Meta's AI shopping agent Muse has expanded to Messenger and Facebook after launching in Instagram DMs, now reaching users across WhatsApp, Messenger, and Instagram, with shopping cited as the most popular activity among its 10 million current users.",
+    "date": "2026-12-09"
   }
 ]
