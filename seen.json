@@ -1,40 +1,5 @@
 [
   {
-    "url": "https://ecommercenews.eu/72-of-german-tiktok-shop-merchants-sell-across-borders/",
-    "title": "‘72% of German TikTok Shop merchants sell across borders’",
-    "topic": "Marketplaces",
-    "gist": "Research commissioned by TikTok Shop shows that 72% of German merchants on the platform have sold to customers in other European markets, indicating strong cross-border adoption among its seller base.",
-    "date": "2026-11-26"
-  },
-  {
-    "url": "https://internetretailing.net/guest-comment-how-real-time-data-can-help-retailers-handle-the-black-friday-rush/",
-    "title": "GUEST COMMENT How real-time data can help retailers handle the Black Friday rush",
-    "topic": "Retail",
-    "gist": "A Confluent executive outlines how real-time data streaming helps retailers like Victoria's Secret synchronize inventory, fulfillment, and demand signals during peak periods like Black Friday, reducing the lag between events and business decisions.",
-    "date": "2026-11-26"
-  },
-  {
-    "url": "https://www.retailgazette.co.uk/blog/2026/11/shoppers-to-spend-40-per-cent-of-christmas-gift-budgets-on-black-friday-boots-finds/",
-    "title": "Shoppers to spend 40 per cent of Christmas gift budgets on Black Friday, Boots finds",
-    "topic": "Consumer Trends",
-    "gist": "YouGov research commissioned by Boots finds UK shoppers plan to spend roughly 40% of their Christmas gift budgets during Black Friday, with 29% already holding items in baskets awaiting price drops and loyalty rewards growing in importance especially among 18–24-year-olds.",
-    "date": "2026-11-26"
-  },
-  {
-    "url": "https://digiday.com/marketing/brands-race-to-systematize-how-to-know-what-makes-creator-content-worth-paying-for/",
-    "title": "Brands race to systematize how to know what makes creator content worth paying for",
-    "topic": "Ad & Marketing",
-    "gist": "Brands like General Mills are building internal scoring frameworks — such as a 'talkability score' — to systematically evaluate whether creator-driven organic content outperforms paid ads, aiming to make influencer ROI repeatable and scalable.",
-    "date": "2026-11-26"
-  },
-  {
-    "url": "https://digiday.com/marketing/dicks-sporting-goods-is-turning-youth-sports-into-a-premium-ad-business/",
-    "title": "Dick’s Sporting Goods is turning youth sports into a premium ad business",
-    "topic": "Ad & Marketing",
-    "gist": "Dick's Sporting Goods more than doubled its Q3 net income year-over-year, with executives crediting its Dick's Media Network and youth sports app GameChanger as key contributors to growth.",
-    "date": "2026-11-26"
-  },
-  {
     "url": "https://www.infohawk.com/news/2026-11-27-black-friday-webrtc-skimmer",
     "title": "Credit card skimming scripts using WebRTC found on popular shopping sites",
     "topic": "Retail",
@@ -712,5 +677,61 @@
     "topic": "Consumer Trends",
     "gist": "Resale players like Poshmark, ThredUp and Fashionphile are using deals, live selling and pop-ups to push resale as a holiday gifting option.",
     "date": "2026-12-10"
+  },
+  {
+    "url": "https://www.retailgazette.co.uk/blog/2026/12/birkenstock-shares-plunge-23-as-boss-admits-bestseller-became-too-popular/",
+    "title": "Birkenstock shares plunge 23% as boss admits bestseller ‘became too popular’",
+    "topic": "DTC & Brands",
+    "gist": "Birkenstock shares fell 23% after its CEO admitted the Boston clog was over-distributed, particularly through price-sensitive wholesale channels, eroding the brand's premium positioning. The company now plans to restrict supply of that style, expand newer products, and accelerate its own retail store rollout to regain control over distribution.",
+    "date": "2026-12-11"
+  },
+  {
+    "url": "https://www.retaildive.com/news/creators-drive-sales-tiktok-shop-black-friday-campaign/877053/",
+    "title": "Creators drive $1B in sales on TikTok Shop during Black Friday campaign",
+    "topic": "Marketplaces",
+    "gist": "TikTok Shop creators drove over $1 billion in sales during the platform's Black Friday campaign, with new brand participants this year including Sephora, Birkenstock, and Stanley 1913.",
+    "date": "2026-12-11"
+  },
+  {
+    "url": "https://www.retaildive.com/news/beauty-apparel-set-to-win-with-last-minute-holiday-shoppers/876897/",
+    "title": "Beauty, apparel set to win with last-minute holiday shoppers",
+    "topic": "Consumer Trends",
+    "gist": "A new report suggests beauty and apparel categories are positioned to capture last-minute holiday spending, partly because economically pressured consumers may favor lower-cost gift options in these segments.",
+    "date": "2026-12-11"
+  },
+  {
+    "url": "https://www.retailgazette.co.uk/blog/2026/12/temu-expands-uk-fulfilment-network-in-bid-to-speed-up-deliveries/",
+    "title": "Temu expands UK fulfilment network in bid to speed up deliveries",
+    "topic": "Fulfillment & Ops",
+    "gist": "Temu has partnered with UK logistics-tech firm Flox to give its sellers flexible, on-demand warehouse and fulfilment access across Britain, reducing dependence on direct shipping from China and enabling next-day delivery for some products. The move continues Temu's push to build a local-seller infrastructure that makes it more competitive with domestic e-commerce players on delivery speed.",
+    "date": "2026-12-11"
+  },
+  {
+    "url": "https://digiday.com/media-buying/the-stuff-works-wpps-cto-says-agentic-buying-is-now-a-commercial-problem-not-a-tech-one/",
+    "title": "‘The stuff works’: WPP’s CTO says agentic buying is now a commercial problem, not a tech one",
+    "topic": "Ad & Marketing",
+    "gist": "WPP's CTO says its AI-powered media buying agent is technically ready, but the main obstacles now are commercial — publishers and platforms need to change how they operate and what data they make available for agent-to-agent trading to work.",
+    "date": "2026-12-11"
+  },
+  {
+    "url": "https://www.retaildive.com/news/rh-blames-low-demand-on-housing-market-analysts-are-skeptical/877091/",
+    "title": "RH blames low demand on housing market. Analysts are skeptical.",
+    "topic": "Retail",
+    "gist": "RH reported a Q3 earnings miss and cut guidance more sharply than analysts expected, attributing weak demand to a sluggish housing market, though analysts questioned whether that explanation fully accounts for the shortfall.",
+    "date": "2026-12-11"
+  },
+  {
+    "url": "https://www.glossy.co/fashion/luxury/luxury-briefing-luxury-fashion-new-owners-frasers-marc-jacobs/",
+    "title": "Luxury Briefing: Luxury fashion’s new buyers are betting on a market in crisis",
+    "topic": "DTC & Brands",
+    "gist": "Retail group Frasers has reclassified its Premium Lifestyle division as Luxury following acquisitions of Harvey Nichols and The Webster, now operating 144 stores with £424.6M in revenue, though operating profit fell 40% year over year. New buyers like Frasers and G-III are betting on acquiring luxury fashion brands amid a market downturn, raising questions about scaling prestige without destroying brand desirability.",
+    "date": "2026-12-11"
+  },
+  {
+    "url": "https://www.retailgazette.co.uk/blog/2026/12/more-than-200-uk-shopping-centres-face-major-overhaul-as-demand-for-retail-space-shrinks/",
+    "title": "More than 200 UK shopping centres face major overhaul as demand for retail space shrinks",
+    "topic": "Retail",
+    "gist": "More than 200 of the UK's top 500 shopping centres need significant redevelopment, with around 40 facing demolition, as retail space demand shrinks and vacancy rates in town centres hit 15.4%. The gap is widening between struggling older centres and top-performing destinations that continue to attract institutional investment.",
+    "date": "2026-12-11"
   }
 ]
