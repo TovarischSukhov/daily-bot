@@ -1,47 +1,5 @@
 [
   {
-    "url": "https://www.infohawk.com/news/2026-11-27-black-friday-webrtc-skimmer",
-    "title": "Credit card skimming scripts using WebRTC found on popular shopping sites",
-    "topic": "Retail",
-    "gist": "Researchers found card-skimming scripts using WebRTC planted on the checkout pages of Lascana, Samsonite, Revolve, and two other retailers just before Black Friday, stealing payment details before the transaction was processed. The attack exploited third-party marketing pixels and cookie-consent banners to inject code that evaded standard security monitoring by routing stolen data through WebRTC channels.",
-    "date": "2026-11-27"
-  },
-  {
-    "url": "https://www.practicalecommerce.com/future-commerce-ceo-on-ai-brands-trust",
-    "title": "Future Commerce CEO on AI, Brands, Trust",
-    "topic": "AI & Tech",
-    "gist": "Future Commerce CEO Phillip Jackson shares predictions that AI agents will increasingly handle consumer purchases, celebrity brands are losing trust, and ultra-niche brands are gaining traction — and describes how he replaced hundreds of thousands in marketing spend by optimizing for AI answer engines instead of search. He also notes that 70% of consumers still refuse to let an agent buy on their behalf, but expects that to shift quickly.",
-    "date": "2026-11-27"
-  },
-  {
-    "url": "https://internetretailing.net/agentic-shopping-falls-short-as-ai-recommends-out-of-stock-products/",
-    "title": "Agentic shopping falls short as AI recommends out-of-stock products",
-    "topic": "AI & Tech",
-    "gist": "Research by ob.session found that ChatGPT, Gemini, and Claude recommended out-of-stock products nearly 65% of the time across 400+ tested links, with ChatGPT performing best at a 45% success rate. The main failure cause was size-level stock unavailability, and the research argues that the future of agentic commerce depends on retailers exposing accurate, structured product data rather than AI model improvements alone.",
-    "date": "2026-11-27"
-  },
-  {
-    "url": "https://www.modernretail.co/marketing/brands-and-retailers-are-taking-a-full-funnel-approach-to-reddit-holiday-advertising-this-bfcm/",
-    "title": "Brands and retailers are taking a full-funnel approach to Reddit holiday advertising this BFCM",
-    "topic": "Ad & Marketing",
-    "gist": "Major retailers including Levi's, Sephora, Target, and Dick's Sporting Goods are running full-funnel holiday ad campaigns on Reddit, using a mix of shoppable posts, video, and interactive formats to reach shoppers across discovery, consideration, and purchase stages. Reddit is positioning itself as a platform where shoppers actively seek product reviews and gift ideas.",
-    "date": "2026-11-27"
-  },
-  {
-    "url": "https://www.glossy.co/fashion/luxury/luxury-briefing-black-friday-luxury-sales/",
-    "title": "Luxury Briefing: Why luxury retailers keep going back on sale",
-    "topic": "Retail",
-    "gist": "Several luxury brands, including Khaite and Toteme via Net-a-Porter and Mytheresa, are running Black Friday discounts or private sales, raising questions about what repeated discounting does to brand positioning and whether luxury shoppers learn to wait for sales. The piece also covers executive moves at Dior and Isabel Marant.",
-    "date": "2026-11-27"
-  },
-  {
-    "url": "https://modernretail.co.uk/retailers-target-the-cost-of-returns-as-60-of-shoppers-demand-they-remain-free/",
-    "title": "Retailers target the cost of returns as 60% of shoppers demand they remain free",
-    "topic": "Fulfillment & Ops",
-    "gist": "New Scurri research of 150 UK enterprise retailers and 1,028 consumers shows returns are the top operational improvement priority for retailers, yet 60% of consumers still expect returns to remain free and 39% prioritize fast refunds. Retailers are exploring automation and AI to reduce handling costs without passing them on to customers.",
-    "date": "2026-11-27"
-  },
-  {
     "url": "https://www.modernretail.co/podcasts/holiday-shopping-trends-tiktok-shop-ai-search-and-glitzy-celebrity-ads/",
     "title": "Holiday shopping trends: TikTok Shop, AI search and glitzy celebrity ads",
     "topic": "Marketplaces",
@@ -733,5 +691,26 @@
     "topic": "Retail",
     "gist": "More than 200 of the UK's top 500 shopping centres need significant redevelopment, with around 40 facing demolition, as retail space demand shrinks and vacancy rates in town centres hit 15.4%. The gap is widening between struggling older centres and top-performing destinations that continue to attract institutional investment.",
     "date": "2026-12-11"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+    "title": "OpenAI reportedly sees major revenue slowdown",
+    "topic": "AI & Tech",
+    "gist": "OpenAI missed most revenue targets in November, with enterprise sales falling 42% short of goals and overall corporate customer growth slowing to 1% month-over-month, following a period of rapid expansion earlier in 2025.",
+    "date": "2026-12-12"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
+    "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
+    "topic": "Fulfillment & Ops",
+    "gist": "Hyprlabs has unveiled Roobot, a shape-shifting last-mile delivery robot that charges restaurants a flat 10% platform fee and customers nothing, claiming each delivery costs the company about 20 cents; a 40-unit pilot is planned for a U.S. city in 2026.",
+    "date": "2026-12-12"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+    "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+    "topic": "AI & Tech",
+    "gist": "Two former safety employees from Anthropic and OpenAI have joined AI policy nonprofit Encode to push for legislation that would impose hard limits on recursive self-improvement and require mandatory third-party safety evaluators inside AI labs.",
+    "date": "2026-12-12"
   }
 ]
