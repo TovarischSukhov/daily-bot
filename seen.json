@@ -1,26 +1,5 @@
 [
   {
-    "url": "https://www.modernretail.co/podcasts/holiday-shopping-trends-tiktok-shop-ai-search-and-glitzy-celebrity-ads/",
-    "title": "Holiday shopping trends: TikTok Shop, AI search and glitzy celebrity ads",
-    "topic": "Marketplaces",
-    "gist": "Modern Retail's podcast breaks down key holiday shopping trends for Black Friday weekend, spotlighting TikTok Shop's growing role, AI-powered search behavior, and celebrity-driven ad campaigns.",
-    "date": "2026-11-28"
-  },
-  {
-    "url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
-    "title": "Audible removes download option for purchased audiobooks",
-    "topic": "Retail",
-    "gist": "Audible has removed the direct download option for purchased audiobooks from its US desktop website, limiting listeners to streaming via Cloud Player or the Windows-only AudibleSync app, raising questions about what 'ownership' of digital purchases actually means.",
-    "date": "2026-11-28"
-  },
-  {
-    "url": "https://arstechnica.com/shopping/2026/11/the-best-black-friday-deals-ars-could-find/",
-    "title": "The best Black Friday deals Ars could find",
-    "topic": "Consumer Trends",
-    "gist": "Ars Technica's Black Friday deals article opens with a satirical retelling of the 1986 Transformers movie as the fictional origin of Black Friday, before presumably listing deals.",
-    "date": "2026-11-28"
-  },
-  {
     "url": "https://www.retaildive.com/news/winners-and-losers-black-friday-2026/875821/",
     "title": "Winners and losers of Black Friday 2026",
     "topic": "Retail",
@@ -712,5 +691,26 @@
     "topic": "AI & Tech",
     "gist": "Two former safety employees from Anthropic and OpenAI have joined AI policy nonprofit Encode to push for legislation that would impose hard limits on recursive self-improvement and require mandatory third-party safety evaluators inside AI labs.",
     "date": "2026-12-12"
+  },
+  {
+    "url": "https://www.practicalecommerce.com/ecommerces-bot-traffic-dilemma",
+    "title": "Ecommerce’s Bot Traffic Dilemma",
+    "topic": "AI & Tech",
+    "gist": "As AI shopping agents begin to browse, add to cart, and complete purchases autonomously, e-commerce merchants face a new challenge: distinguishing between fraudulent bots and legitimate AI agents that represent real sales opportunities. New identity and trust protocols from Experian, Visa, and Cloudflare are emerging to help merchants verify agent identity, but experts warn that identity alone is insufficient — merchants also need to evaluate agent behavior.",
+    "date": "2026-12-13"
+  },
+  {
+    "url": "https://azure.status.microsoft/en-us/status",
+    "title": "Global Azure Outage",
+    "topic": "AI & Tech",
+    "gist": "Microsoft Azure experienced a global outage, as indicated by its status page.",
+    "date": "2026-12-13"
+  },
+  {
+    "url": "https://www.air.security/blog-posts/ai-hulud",
+    "title": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
+    "topic": "AI & Tech",
+    "gist": "A live supply-chain attack called AI Hulud is poisoning AI agent configuration files (for Claude, Gemini, Cursor, VS Code) inside GitHub repositories by using stolen tokens, deploying a credential-stealing payload that harvests cloud secrets, browser logins, and SSH keys across 400+ repositories in roughly 50 accounts. The campaign targets developers who use AI coding agents, not code packages, meaning the attack fires the moment an affected repository is opened in a supported agent.",
+    "date": "2026-12-13"
   }
 ]
