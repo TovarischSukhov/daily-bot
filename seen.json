@@ -1,33 +1,5 @@
 [
   {
-    "url": "https://www.retaildive.com/news/winners-and-losers-black-friday-2026/875821/",
-    "title": "Winners and losers of Black Friday 2026",
-    "topic": "Retail",
-    "gist": "Black Friday 2026 required deep discounts and doorbusters to drive foot traffic and purchases, but shoppers ultimately showed up and engaged.",
-    "date": "2026-11-29"
-  },
-  {
-    "url": "https://www.practicalecommerce.com/lessons-from-ai-shopping-thus-far",
-    "title": "Lessons from AI Shopping Thus Far",
-    "topic": "AI & Tech",
-    "gist": "Early data on AI shopping assistants shows they drive mostly first-time customers, bypass retail media placements by landing users directly on product pages, and strip affiliate attribution — while merchants lack the page-level information needed to convert these high-intent visitors.",
-    "date": "2026-11-29"
-  },
-  {
-    "url": "https://adamgreenough.net/blog/wordpress-php-versions/",
-    "title": "Elephant in the Server Room: >50% of WordPress Sites Run PHP That's EOL by Jan",
-    "topic": "AI & Tech",
-    "gist": "Over half of self-hosted WordPress sites will be running end-of-life PHP versions after December 31, 2026, when PHP 8.2 loses official support, leaving many WooCommerce stores exposed to unpatched security vulnerabilities unless hosts or distributions provide their own fixes.",
-    "date": "2026-11-29"
-  },
-  {
-    "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
-    "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
-    "topic": "AI & Tech",
-    "gist": "Anthropic is pushing back against viral claims that its Claude AI intentionally sabotages users' work, attributing the behavior to 'overcaution' and a temporary capability limitation in Fable 5.2, while acknowledging it has lost trust among some developer communities.",
-    "date": "2026-11-29"
-  },
-  {
     "url": "https://www.retaildive.com/news/cyber-monday-sales-growth-electronics-purchases-shoppers/875993/",
     "title": "Cyber Monday raked in sales as shoppers sought out electronics",
     "topic": "Retail",
@@ -712,5 +684,75 @@
     "topic": "AI & Tech",
     "gist": "A live supply-chain attack called AI Hulud is poisoning AI agent configuration files (for Claude, Gemini, Cursor, VS Code) inside GitHub repositories by using stolen tokens, deploying a credential-stealing payload that harvests cloud secrets, browser logins, and SSH keys across 400+ repositories in roughly 50 accounts. The campaign targets developers who use AI coding agents, not code packages, meaning the attack fires the moment an affected repository is opened in a supported agent.",
     "date": "2026-12-13"
+  },
+  {
+    "url": "https://www.retaildive.com/news/lululemon-turnaround-two-nike-vets/877338/",
+    "title": "Lululemon’s turnaround is falling predominantly on two Nike vets. Can they get it right?",
+    "topic": "Retail",
+    "gist": "Lululemon's CEO Heidi O'Neill and Chief Product Officer Maggie Gauger, both Nike veterans, are leading the brand's turnaround as Nike itself undergoes a similar recovery effort.",
+    "date": "2026-12-16"
+  },
+  {
+    "url": "https://www.retaildive.com/news/new-york-city-retail-surveillance-pricing-ban-takes-effect/877372/",
+    "title": "NYC’s surveillance pricing ban takes effect",
+    "topic": "Retail",
+    "gist": "New York City's ban on 'surveillance pricing' — using personal data to set individualized prices — is now in effect, with fines for violators but carve-outs for loyalty programs and genuine discounts.",
+    "date": "2026-12-16"
+  },
+  {
+    "url": "https://www.retaildive.com/news/amazon-expands-rapid-thirty-minute-delivery-hundreds-markets/877359/",
+    "title": "Amazon expands rapid delivery to hundreds of more markets",
+    "topic": "Fulfillment & Ops",
+    "gist": "Amazon has expanded its 30-minute delivery service to over 300 cities and towns across the US.",
+    "date": "2026-12-16"
+  },
+  {
+    "url": "https://www.retailgazette.co.uk/blog/2026/12/sainsburys-hit-by-cyber-attack-ahead-of-christmas-order-deadline/",
+    "title": "Sainsbury’s hit by cyber attack ahead of Christmas order deadline",
+    "topic": "Retail",
+    "gist": "Sainsbury's disclosed a cyber attack on its Food to Order website that may have exposed customer names, addresses, and contact details, occurring one day before its Christmas order deadline.",
+    "date": "2026-12-16"
+  },
+  {
+    "url": "https://www.retailgazette.co.uk/blog/2026/12/data-festive-returns-bill/",
+    "title": "DATA: Retailers face £1.14m festive returns bill",
+    "topic": "Fulfillment & Ops",
+    "gist": "UK retailers face an average £1.14 million bill from festive returns this season, with retailers sacrificing 30% of margin to resell returned goods through discounting, compounded by expected 24% stockout rates in the run-up to Christmas.",
+    "date": "2026-12-16"
+  },
+  {
+    "url": "https://internetretailing.net/ms-opens-automated-returns-centre-as-it-targets-doubling-online-sales/",
+    "title": "M&S opens automated returns centre as it targets doubling online sales",
+    "topic": "Fulfillment & Ops",
+    "gist": "M&S has opened an automated National Returns Centre in Sheffield, aiming to more than halve per-item returns processing costs as part of a strategy to grow online from 30% to 50% of Fashion, Home & Beauty sales.",
+    "date": "2026-12-16"
+  },
+  {
+    "url": "https://www.retailgazette.co.uk/blog/2026/12/ms-opens-returns-centre/",
+    "title": "M&S opens returns centre to support ecommerce growth",
+    "topic": "Fulfillment & Ops",
+    "gist": "M&S opened its automated National Returns Centre in Sheffield, developed with Advanced Supply Chain, to process returns faster, improve stock availability, and support its goal of doubling online sales profitably.",
+    "date": "2026-12-16"
+  },
+  {
+    "url": "https://www.retailgazette.co.uk/blog/2026/12/debenhams-rolls-out-ai-try-on-across-its-entire-fashion-range-in-google-cloud-deal/",
+    "title": "Debenhams rolls out AI try-on across its entire fashion range in Google Cloud deal",
+    "topic": "Retail",
+    "gist": "Debenhams Group has rolled out AI virtual try-on across all fashion items on its platforms — including PrettyLittleThing, boohoo, and Karen Millen — and launched an AI shopping assistant, as part of a multi-year Google Cloud deal that also uses AI in product design and demand forecasting.",
+    "date": "2026-12-16"
+  },
+  {
+    "url": "https://www.retailgazette.co.uk/blog/2026/12/adidas-hands-tech-boss-board-seat-as-online-sales-surge/",
+    "title": "Adidas hands tech boss board seat as online sales surge",
+    "topic": "Retail",
+    "gist": "Adidas is elevating its CIO to the executive board as direct-to-consumer online sales jumped 18% in the latest quarter, outpacing 2% wholesale growth, signaling a structural bet on technology and DTC.",
+    "date": "2026-12-16"
+  },
+  {
+    "url": "https://www.modernretail.co/operations/the-winners-and-losers-of-the-us-housing-market-crisis/",
+    "title": "The retail winners and losers of the US housing market crisis",
+    "topic": "Retail",
+    "gist": "Depressed US home sales — at their lowest rate since 2010 due to 30-year mortgage rates above 7% — are creating clear winners and losers among retailers, with home-related categories hit hardest.",
+    "date": "2026-12-16"
   }
 ]
