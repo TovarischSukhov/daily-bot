@@ -1,33 +1,5 @@
 [
   {
-    "url": "https://ecommercenews.eu/icecat-sues-openai-over-use-of-ecommerce-product-data/",
-    "title": "Icecat sues OpenAI over use of ecommerce product data",
-    "topic": "AI & Tech",
-    "gist": "Icecat, a Dutch product data provider, is suing OpenAI for allegedly using its e-commerce product database without authorization to train ChatGPT, claiming roughly €155 million in damages and demanding data removal.",
-    "date": "2026-12-05"
-  },
-  {
-    "url": "https://calmatters.digitaldemocracy.org/bills/b-29278",
-    "title": "California to require businesses to provide customers with human support",
-    "topic": "Retail",
-    "gist": "A California bill would require businesses to offer customers access to human support, generating significant discussion on Hacker News.",
-    "date": "2026-12-05"
-  },
-  {
-    "url": "https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/",
-    "title": "California to chatbot-weary customers: Starting in 2027, you can demand a human agent",
-    "topic": "Retail",
-    "gist": "California's new law, effective January 2027, requires companies with $500M+ in annual revenue to connect customers with a human agent within 15 minutes of request, and bans chatbots from impersonating humans.",
-    "date": "2026-12-05"
-  },
-  {
-    "url": "https://www.retaildive.com/news/rhone-tom-ford-fashion-exec-first-president-apparel-retailers-tariff-woes/876375/",
-    "title": "Rhone names first president and apparel faces new tariff woes",
-    "topic": "DTC & Brands",
-    "gist": "DTC menswear brand Rhone has appointed its first president, a Tom Ford Fashion alum, while new Trump administration tariffs are adding fresh cost pressure on apparel retailers.",
-    "date": "2026-12-05"
-  },
-  {
     "url": "https://www.practicalecommerce.com/ai-agents-blur-ecommerce-authorization",
     "title": "AI Agents Blur Ecommerce Authorization",
     "topic": "AI & Tech",
@@ -670,5 +642,12 @@
     "topic": "Retail",
     "gist": "Holiday mall foot traffic got a Black Friday lift but started slowing earlier than usual this season, compounded by one fewer Saturday before Christmas compared to last year.",
     "date": "2026-12-19"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/19/kathy-hochuls-veto-looks-like-good-news-for-nyc-surveillance-pricing-ban/",
+    "title": "Kathy Hochul’s veto looks like good news for NYC surveillance pricing ban",
+    "topic": "Retail",
+    "gist": "New York Governor Hochul will veto a statewide surveillance pricing ban, which inadvertently clears the way for New York City's own ban — passed in December and set to take effect in 2027 — to move forward without being overridden by state law.",
+    "date": "2026-12-20"
   }
 ]
