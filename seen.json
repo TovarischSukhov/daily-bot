@@ -1,19 +1,5 @@
 [
   {
-    "url": "https://www.practicalecommerce.com/ai-agents-blur-ecommerce-authorization",
-    "title": "AI Agents Blur Ecommerce Authorization",
-    "topic": "AI & Tech",
-    "gist": "As AI shopping agents begin executing purchases autonomously, a gap emerges between authentication (is the agent real?) and authorization (did the shopper actually approve this specific purchase?) — leaving merchants exposed to a new class of chargebacks and disputes where the evidence trail may sit with the AI provider, not the merchant.",
-    "date": "2026-12-06"
-  },
-  {
-    "url": "https://twitter.com/ns123abc/status/2128911006709457268",
-    "title": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off ONE DAY",
-    "topic": "AI & Tech",
-    "gist": "OpenAI's CFO acknowledged that the widely reported '$3B ad run rate' figure was extrapolated by annualizing a single day of revenue — Cyber Monday.",
-    "date": "2026-12-06"
-  },
-  {
     "url": "https://www.retaildive.com/news/black-friday-cyber-monday-apparel-retailers-deep-discounting-drives-sales/876491/",
     "title": "Black Friday and Cyber Monday apparel spending driven by deep discounts",
     "topic": "Retail",
@@ -649,5 +635,47 @@
     "topic": "Retail",
     "gist": "New York Governor Hochul will veto a statewide surveillance pricing ban, which inadvertently clears the way for New York City's own ban — passed in December and set to take effect in 2027 — to move forward without being overridden by state law.",
     "date": "2026-12-20"
+  },
+  {
+    "url": "https://internetretailing.net/super-saturday-fails-to-deliver-festive-footfall-boost-as-shopper-numbers-fall-6-5/",
+    "title": "Super Saturday fails to deliver festive footfall boost as shopper numbers fall 6.5%",
+    "topic": "Retail",
+    "gist": "UK retail footfall dropped 6.5% year-on-year on 'Super Saturday' (19 December), with high streets down 8.9%, as rain and price-conscious shoppers stayed home; 63% of consumers cited price as their top priority and 43% plan to concentrate spending around Boxing Day sales.",
+    "date": "2026-12-21"
+  },
+  {
+    "url": "https://www.modernretail.co/operations/how-von-dutchs-new-owners-took-the-brand-from-25-million-to-350-million-in-2-years/",
+    "title": "How Von Dutch’s new owners took the brand from $25 million to $350 million in 2 years",
+    "topic": "DTC & Brands",
+    "gist": "WSG Brands acquired Von Dutch in 2024 and, under new CEO Jack Cheika, grew the brand from $25M to $350M in revenue within two years by repositioning it from a Y2K nostalgia label into a contemporary lifestyle brand.",
+    "date": "2026-12-21"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
+    "title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
+    "topic": "Marketplaces",
+    "gist": "Amazon has partnered with AI agent Instinct to let it browse Amazon's catalog and make product recommendations, but requires users to switch to Alexa to complete a purchase; the deal uses Amazon's MCP and allows sponsored products to appear in Instinct's recommendations.",
+    "date": "2026-12-21"
+  },
+  {
+    "url": "https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html",
+    "title": "Meta Spies on Muse Conversations",
+    "topic": "Marketplaces",
+    "gist": "Security researcher Bruce Schneier reports that Meta monitors and logs user conversations with its Muse AI shopping assistant, raising privacy concerns about how the data may be used.",
+    "date": "2026-12-21"
+  },
+  {
+    "url": "https://digiday.com/marketing/nike-finds-a-win-in-grand-theft-auto-merch-even-as-it-reports-revenue-miss/",
+    "title": "Nike finds a win in ‘Grand Theft Auto’ merch, even as it reports revenue miss",
+    "topic": "DTC & Brands",
+    "gist": "Nike reported a fiscal Q2 revenue miss but highlighted strong sales from its 'Vice City' collection tied to the GTA VI launch, developed in collaboration with the Miami Heat and Travis Scott's Cactus Jack brand.",
+    "date": "2026-12-21"
+  },
+  {
+    "url": "https://www.glossy.co/beauty/land-air-sea-screen-why-elemis-was-everywhere-in-2026/",
+    "title": "Land, air, sea and screen: Why Elemis was everywhere in 2026",
+    "topic": "DTC & Brands",
+    "gist": "Skincare brand Elemis pursued aggressive U.S. market growth in 2026 through a broad mix of partnerships — subscription boxes, F1 sponsorship, luxury hospitality, and wellness events — prioritizing physical product trials as its primary discovery mechanism.",
+    "date": "2026-12-21"
   }
 ]
