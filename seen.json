@@ -1,89 +1,5 @@
 [
   {
-    "url": "https://www.retaildive.com/news/black-friday-cyber-monday-apparel-retailers-deep-discounting-drives-sales/876491/",
-    "title": "Black Friday and Cyber Monday apparel spending driven by deep discounts",
-    "topic": "Retail",
-    "gist": "A slow fall season left apparel retailers with excess inventory heading into Black Friday/Cyber Monday, pushing them to offer deeper discounts even as overall retail sales rose year-over-year.",
-    "date": "2026-12-07"
-  },
-  {
-    "url": "https://www.retaildive.com/news/childrens-place-stores-close-despite-bankruptcy-bid/876541/",
-    "title": "All Children’s Place stores to close despite $31M bid",
-    "topic": "Retail",
-    "gist": "Children's Place will close all its stores as part of its bankruptcy proceedings, with its largest shareholder bidding $31M for intellectual property only, leaving operations unsupported.",
-    "date": "2026-12-07"
-  },
-  {
-    "url": "https://www.retaildive.com/news/grove-collaborative-risk-delisting-nyse-notice/876552/",
-    "title": "Grove Collaborative at risk of NYSE delisting, again",
-    "topic": "DTC & Brands",
-    "gist": "Grove Collaborative, the DTC e-commerce retailer, faces NYSE delisting again after falling below the $1 minimum stock price requirement amid ongoing sales decline.",
-    "date": "2026-12-07"
-  },
-  {
-    "url": "https://www.modernretail.co/operations/unseasonably-warm-weather-hurt-q3-sales-was-it-preventable/",
-    "title": "Unseasonably warm weather hurt Q3 sales — was it preventable?",
-    "topic": "Retail",
-    "gist": "Record-warm October weather globally delayed demand for cold-weather categories, hitting retailers like Gap's Old Navy and Athleta with flat or negative comparable sales and forcing discounting to clear inventory.",
-    "date": "2026-12-07"
-  },
-  {
-    "url": "https://www.practicalecommerce.com/track-google-ai-traffic-to-your-store",
-    "title": "Track Google AI Traffic to Your Store",
-    "topic": "Ad & Marketing",
-    "gist": "Google Search Console's Generative AI report now includes click metrics alongside impressions, letting e-commerce site owners see which product and content pages are driving clicks from AI Overviews and image-based searches.",
-    "date": "2026-12-07"
-  },
-  {
-    "url": "https://www.retaildive.com/news/consumer-discretionary-spending-behavior-beyond-holiday-season-inflation-budgets/875997/",
-    "title": "Consumer spending beyond the holidays",
-    "topic": "Consumer Trends",
-    "gist": "By 2027, more middle-income households are projected to tighten spending as the cost of living rises and economic momentum stays weak, posing a headwind for retailers dependent on that segment.",
-    "date": "2026-12-07"
-  },
-  {
-    "url": "https://ecommercenews.eu/vinted-could-be-valued-at-16-billion-euros/",
-    "title": "Vinted: ‘could be valued at 16 billion euros’",
-    "topic": "Marketplaces",
-    "gist": "Second-hand marketplace Vinted is seeking a capital injection that could value the company at €16 billion, though the target raise amount has not been disclosed.",
-    "date": "2026-12-07"
-  },
-  {
-    "url": "https://www.retailgazette.co.uk/blog/2026/12/fashions-missing-layer-why-brands-are-easy-to-find-and-hard-to-understand/",
-    "title": "Fashion’s missing layer: why brands are easy to find and hard to understand",
-    "topic": "DTC & Brands",
-    "gist": "Research across 54 fashion brands found that most are findable but poorly understood — brands average 56.7 on discoverability vs. 36.1 on being clearly understood, and the gap correlates directly with share of search and customer retention.",
-    "date": "2026-12-07"
-  },
-  {
-    "url": "https://www.retailgazette.co.uk/blog/2026/12/john-lewis-sells-a-pop-mart-collectable-every-90-seconds-at-christmas-launch/",
-    "title": "John Lewis sells a Pop Mart collectable every 90 seconds at Christmas launch",
-    "topic": "Retail",
-    "gist": "John Lewis sold a Pop Mart collectable every 90 seconds at its Christmas Drop Shop launch, using a 24-hour in-store exclusive to drive foot traffic before releasing the limited collection online.",
-    "date": "2026-12-07"
-  },
-  {
-    "url": "https://digiday.com/media-buying/media-buying-briefing-social-and-search-are-set-to-rise-in-2027-even-as-global-ad-spending-cools/",
-    "title": "Media Buying Briefing:  Social and search are set to rise in 2027 even as global ad spending cools",
-    "topic": "Ad & Marketing",
-    "gist": "Global ad spend growth is forecast to slow to between 6.3% and 8.5% in 2027, down from 11% in 2025–2026, with social and search still expected to gain share despite the overall cooldown.",
-    "date": "2026-12-07"
-  },
-  {
-    "url": "https://digiday.com/media/tiktoks-impressions-and-creator-led-sales-tell-different-stories/",
-    "title": "TikTok’s impressions and creator-led sales tell different stories",
-    "topic": "Marketplaces",
-    "gist": "TikTok recorded 84% year-over-year sales growth during Black Friday/Cyber Monday despite creator complaints about low engagement and moderation issues, with commerce and live shopping appearing to diverge from organic content performance.",
-    "date": "2026-12-07"
-  },
-  {
-    "url": "https://www.modernretail.co/operations/home-depot/",
-    "title": "New Home Depot CEO Richard McPhail bets big on the $700 billion pro market",
-    "topic": "Retail",
-    "gist": "New Home Depot CEO Richard McPhail is doubling down on the professional contractor segment, planning 40–50 new SRS Distribution branch openings as pros already account for roughly half of revenue despite being only 10% of customers.",
-    "date": "2026-12-07"
-  },
-  {
     "url": "https://www.retaildive.com/news/dsw-footwear-sales-stumble-consumers-drag-feet-Q3/876673/",
     "title": "DSW stumbles as consumers drag their feet",
     "topic": "Retail",
@@ -677,5 +593,47 @@
     "topic": "DTC & Brands",
     "gist": "Skincare brand Elemis pursued aggressive U.S. market growth in 2026 through a broad mix of partnerships — subscription boxes, F1 sponsorship, luxury hospitality, and wellness events — prioritizing physical product trials as its primary discovery mechanism.",
     "date": "2026-12-21"
+  },
+  {
+    "url": "https://digiday.com/podcasts/the-3-biggest-ai-decisions-marketers-made-in-2026/",
+    "title": "The 3 biggest AI decisions marketers made in 2026",
+    "topic": "Ad & Marketing",
+    "gist": "In 2026, marketers faced three major AI decisions: placing ads in AI chatbots, letting AI agents handle media buying, and using AI-generated creative in consumer campaigns. New optimization disciplines (GEO, AEO) emerged alongside these shifts.",
+    "date": "2026-12-22"
+  },
+  {
+    "url": "https://www.modernretail.co/operations/how-2026-became-the-year-of-the-squishy-toy/",
+    "title": "How 2026 became the year of the squishy toy",
+    "topic": "Consumer Trends",
+    "gist": "A math teacher turned fidget-toy entrepreneur built a viral TikTok following, launched an online store in 2020, opened a physical retail location in 2023, and in 2026 pioneered 'fidget trading' — a community swap trend she created around sensory toys.",
+    "date": "2026-12-22"
+  },
+  {
+    "url": "https://www.modernretail.co/operations/brands-briefing-how-dtc-c-suite-turnover-in-2026-reflects-an-increased-pressure-to-deliver/",
+    "title": "Brands Briefing: How DTC C-suite turnover in 2026 reflects ‘an increased pressure to deliver’",
+    "topic": "DTC & Brands",
+    "gist": "DTC brands including Rhone, Jupiter, Khy, Skims, and Vuori made notable C-suite changes in 2026, bringing in new CEOs and CMOs as brands face macroeconomic pressure and the need to adapt to AI-driven operations.",
+    "date": "2026-12-22"
+  },
+  {
+    "url": "https://www.glossy.co/fashion/fashion-brands-ai-shopping-agents-styling/",
+    "title": "Fashion’s AI shopping agents need a better brief from brands",
+    "topic": "AI & Tech",
+    "gist": "Fashion retailers including J.Crew, Couper, and Zalando are deploying AI shopping assistants that replicate parts of a store associate's role, but struggle to give the software the nuanced product and fit information a human associate would use.",
+    "date": "2026-12-22"
+  },
+  {
+    "url": "https://www.retaildive.com/news/ikea-opening-three-hundred-small-format-stores/886444/",
+    "title": "Ikea to open up to 300 small-format stores within 2 years",
+    "topic": "Retail",
+    "gist": "Ingka Group, Ikea's largest franchisee, plans to open up to 300 small-format Ikea Shop locations primarily across Europe within two years.",
+    "date": "2026-12-22"
+  },
+  {
+    "url": "https://www.retaildive.com/news/nike-limits-hiring-cuts-travel-budget-turnaround/886438/",
+    "title": "With a return to growth still years off, Nike limits hiring, cuts travel budget",
+    "topic": "Retail",
+    "gist": "Nike is limiting hiring and cutting its travel budget after reporting an 11% revenue decline in its latest quarter, with a return to growth not expected for several years.",
+    "date": "2026-12-22"
   }
 ]
