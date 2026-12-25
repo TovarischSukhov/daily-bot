@@ -1,110 +1,5 @@
 [
   {
-    "url": "https://www.modernretail.co/operations/costcos-slowing-membership-growth-puts-a-damper-on-earnings/",
-    "title": "Costco’s slowing membership growth puts a damper on earnings",
-    "topic": "Retail",
-    "gist": "Costco's operating margin slipped to 3.85% in Q1, down from 3.99% the prior quarter, as membership fee income growth decelerated to 6.1% year-over-year from 7.3% the quarter before.",
-    "date": "2026-12-10"
-  },
-  {
-    "url": "https://modernretail.co.uk/shoezone-surpasses-1-4m-sales-on-tiktok-shop-in-under-a-year/",
-    "title": "Shoezone surpasses £1.4m sales on TikTok Shop in under a year",
-    "topic": "Marketplaces",
-    "gist": "Shoezone generated £1.4 million in sales on TikTok Shop within its first year on the platform, with over 137,700 orders — more than 70% driven by video content and over half of those by affiliate creators.",
-    "date": "2026-12-10"
-  },
-  {
-    "url": "https://modernretail.co.uk/beyond-the-1-3bn-headline-the-black-friday-lessons-retailers-should-learn/",
-    "title": "Beyond the £1.3bn headline: The Black Friday Lessons Retailers Should Learn",
-    "topic": "Retail",
-    "gist": "UK online spending hit a record £1.3 billion on Black Friday 2026, up 9.1% year-on-year, but retail experts argue the real post-event work lies in auditing returns speed, fulfilment gaps, customer communications, and infrastructure weaknesses exposed during peak.",
-    "date": "2026-12-10"
-  },
-  {
-    "url": "https://www.retaildive.com/news/lowes-walmart-marketplace-appliances-strategy/876972/",
-    "title": "Lowe’s to sell appliances on Walmart’s marketplace",
-    "topic": "Marketplaces",
-    "gist": "Lowe's is listing appliances on Walmart's marketplace as part of a 'fulfillment as a service' strategy, using its logistics capabilities to generate a new revenue stream beyond its own retail sales.",
-    "date": "2026-12-10"
-  },
-  {
-    "url": "https://www.retaildive.com/news/birkenstock-boston-clog-monster-us-business-q4-earnings-sales-growth/876937/",
-    "title": "Classic Birkenstock clog is a ‘monster’ holding back the US business, CEO says",
-    "topic": "DTC & Brands",
-    "gist": "Birkenstock CEO Oliver Reichert says the classic Boston Taupe clog dominates US sales to the point of crowding out newer styles that perform well in other markets, compounded by extra caution among American consumers.",
-    "date": "2026-12-10"
-  },
-  {
-    "url": "https://techcrunch.com/2026/12/10/google-updates-its-shopping-protocol-to-let-users-buy-directly-from-youtube-ads/",
-    "title": "Google updates its shopping protocol to let users buy directly from YouTube ads",
-    "topic": "Ad & Marketing",
-    "gist": "Google has made UCP-enabled checkout through Google Pay for YouTube ads generally available in the US, letting shoppers buy directly from ads in a few steps, while expanding the standard to more SMB platforms including Shopify across the US, Canada, and Australia.",
-    "date": "2026-12-10"
-  },
-  {
-    "url": "https://www.modernretail.co/operations/best-buy-wants-to-lure-you-in-with-experiences/",
-    "title": "Best Buy wants to lure you in with experiences",
-    "topic": "Retail",
-    "gist": "Best Buy is adding in-store experiences including a collectibles zone, a Google Gemini interaction area, and a vinyl music shop, alongside existing shop-in-shops with Meta, IKEA, and Secretlab, as a strategy to drive physical store traffic and growth.",
-    "date": "2026-12-10"
-  },
-  {
-    "url": "https://www.retailgazette.co.uk/blog/2026/12/frasers-profits-jump-30-9/",
-    "title": "Frasers profits jump 30.9% as luxury strategy gathers pace",
-    "topic": "Retail",
-    "gist": "Frasers Group reported a 30.9% jump in adjusted pre-tax profits to £380.7m for the 26 weeks to October 2026, driven by international retail growth and acquisitions including Harvey Nichols and a majority stake in Hugo Boss, as it builds out a luxury division.",
-    "date": "2026-12-10"
-  },
-  {
-    "url": "https://www.practicalecommerce.com/email-marketing-faces-an-ai-gatekeeper",
-    "title": "Email Marketing Faces an AI Gatekeeper",
-    "topic": "Ad & Marketing",
-    "gist": "AI agents with inbox access — such as Google's AI Inbox and personal agents like OpenAI's Dots — are beginning to intercept, summarize, or suppress marketing emails before recipients see them, with 30% of US consumers in an October 2026 survey already having granted an AI assistant access to their email.",
-    "date": "2026-12-10"
-  },
-  {
-    "url": "https://www.retailgazette.co.uk/blog/2026/12/boots-wellness/",
-    "title": "Boots: “you can no longer talk about beauty without talking about wellness”",
-    "topic": "Consumer Trends",
-    "gist": "Boots' 2026 year-end review shows K-beauty sales more than doubled, electrolyte powder searches rose 95%, and 75% of customers who discovered a product online chose to buy it in-store, as the boundary between beauty and wellness continued to dissolve.",
-    "date": "2026-12-10"
-  },
-  {
-    "url": "https://www.retailgazette.co.uk/blog/2026/12/eu-unsold-stock-1480-tonnes/",
-    "title": "EU forces retailers to reveal scale of unsold stock waste as first figures expose 1,480 tonnes discarded",
-    "topic": "Retail",
-    "gist": "First disclosures under the EU's Ecodesign for Sustainable Products Regulation show 17 fashion and footwear companies discarded approximately 1,480 tonnes of unsold products, with large variation between businesses and significant gaps in tracking where surplus stock ends up after leaving distribution networks.",
-    "date": "2026-12-10"
-  },
-  {
-    "url": "https://digiday.com/marketing/confessions-ai-drove-my-seo-agency-out-of-business-now-im-a-pharmacist/",
-    "title": "Confessions: AI drove my SEO agency out of business, now I’m a pharmacist",
-    "topic": "Ad & Marketing",
-    "gist": "An SEO agency founder describes how clients cut SEO budgets as AI-driven zero-click search eroded traffic value, ultimately leading to the closure of his 11-person agency and a career change to pharmacy.",
-    "date": "2026-12-10"
-  },
-  {
-    "url": "https://digiday.com/media/media-briefing-publishers-made-more-affiliate-revenue-from-less-black-friday-traffic/",
-    "title": "Media Briefing: Publishers made more affiliate revenue from less Black Friday traffic",
-    "topic": "Ad & Marketing",
-    "gist": "Publishers reported higher affiliate commerce revenue from Black Friday and Cyber Monday 2026 despite lower traffic volumes, suggesting that revenue per session is improving even as overall search-driven traffic declines.",
-    "date": "2026-12-10"
-  },
-  {
-    "url": "https://www.modernretail.co/technology/the-rise-of-ai-scam-marketing/",
-    "title": "The rise of AI scam marketing",
-    "topic": "Retail",
-    "gist": "Visa blocked 75% more payment-related scams by dollar value this Black Friday compared to last year, with AI enabling fraudsters to execute faster and more convincing full attack cycles that leave legitimate retailers facing chargebacks and damaged brand trust.",
-    "date": "2026-12-10"
-  },
-  {
-    "url": "https://www.modernretail.co/marketing/poshmark-thredup-fashionphile-promotions-holiday-shoppers-resale/",
-    "title": "Poshmark, ThredUp, Fashionphile ramp up holiday promotions as shoppers turn to resale",
-    "topic": "Consumer Trends",
-    "gist": "Resale players like Poshmark, ThredUp and Fashionphile are using deals, live selling and pop-ups to push resale as a holiday gifting option.",
-    "date": "2026-12-10"
-  },
-  {
     "url": "https://www.retailgazette.co.uk/blog/2026/12/birkenstock-shares-plunge-23-as-boss-admits-bestseller-became-too-popular/",
     "title": "Birkenstock shares plunge 23% as boss admits bestseller ‘became too popular’",
     "topic": "DTC & Brands",
@@ -579,5 +474,33 @@
     "topic": "Consumer Trends",
     "gist": "A 2026 YPulse report found 67% of 13–39 year-olds dislike their phone usage, and 89% want more offline hobbies, driving a retail boom in analog categories like tabletop games, crafting, and screen-free gadgets.",
     "date": "2026-12-24"
+  },
+  {
+    "url": "https://digiday.com/marketing/as-amazon-towers-over-retail-media-walmart-is-closing-in-with-a-bigger-ad-tech-arsenal-for-2027/",
+    "title": "As Amazon towers over retail media, Walmart is closing in with a bigger ad tech arsenal for 2027",
+    "topic": "Ad & Marketing",
+    "gist": "Walmart's retail media network has reached $6.4 billion in global ad spend (up 46% YoY), earning it the #2 U.S. retail media ranking behind Amazon's $68 billion ad business. Walmart is investing in expanded ad tech capabilities aimed at closing the gap further by 2027.",
+    "date": "2026-12-25"
+  },
+  {
+    "url": "https://www.practicalecommerce.com/writing-product-descriptions-at-scale",
+    "title": "Writing Product Descriptions at Scale",
+    "topic": "Retail",
+    "gist": "A content marketer outlines a spreadsheet-plus-AI workflow for generating product descriptions at scale, anchoring copy in real shopper questions and verified supplier specs rather than AI-generated guesses. The process includes A/B testing to track the impact of revised descriptions on sales and returns.",
+    "date": "2026-12-25"
+  },
+  {
+    "url": "https://twitter.com/wufang40615703/status/2136311263143874671",
+    "title": "Opus had silently removed full protein sequences from our mutation SFT data",
+    "topic": "AI & Tech",
+    "gist": "Article text was unavailable — only a JavaScript-disabled browser notice from X.com was returned.",
+    "date": "2026-12-25"
+  },
+  {
+    "url": "https://digiday.com/media/the-creator-economys-2027-hot-takes-less-engagement-more-creativity-and-longer-form-storytelling/",
+    "title": "The creator economy’s 2027 hot takes: less engagement, more creativity and longer-form storytelling",
+    "topic": "Ad & Marketing",
+    "gist": "Eight creator economy executives share predictions for 2027, pointing toward a shift away from pure engagement metrics and toward creativity and longer-form storytelling as the industry builds more mature infrastructure. The piece highlights less obvious bets shaping how brands approach creator marketing in the year ahead.",
+    "date": "2026-12-25"
   }
 ]
