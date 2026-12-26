@@ -1,61 +1,5 @@
 [
   {
-    "url": "https://www.retailgazette.co.uk/blog/2026/12/birkenstock-shares-plunge-23-as-boss-admits-bestseller-became-too-popular/",
-    "title": "Birkenstock shares plunge 23% as boss admits bestseller ‘became too popular’",
-    "topic": "DTC & Brands",
-    "gist": "Birkenstock shares fell 23% after its CEO admitted the Boston clog was over-distributed, particularly through price-sensitive wholesale channels, eroding the brand's premium positioning. The company now plans to restrict supply of that style, expand newer products, and accelerate its own retail store rollout to regain control over distribution.",
-    "date": "2026-12-11"
-  },
-  {
-    "url": "https://www.retaildive.com/news/creators-drive-sales-tiktok-shop-black-friday-campaign/877053/",
-    "title": "Creators drive $1B in sales on TikTok Shop during Black Friday campaign",
-    "topic": "Marketplaces",
-    "gist": "TikTok Shop creators drove over $1 billion in sales during the platform's Black Friday campaign, with new brand participants this year including Sephora, Birkenstock, and Stanley 1913.",
-    "date": "2026-12-11"
-  },
-  {
-    "url": "https://www.retaildive.com/news/beauty-apparel-set-to-win-with-last-minute-holiday-shoppers/876897/",
-    "title": "Beauty, apparel set to win with last-minute holiday shoppers",
-    "topic": "Consumer Trends",
-    "gist": "A new report suggests beauty and apparel categories are positioned to capture last-minute holiday spending, partly because economically pressured consumers may favor lower-cost gift options in these segments.",
-    "date": "2026-12-11"
-  },
-  {
-    "url": "https://www.retailgazette.co.uk/blog/2026/12/temu-expands-uk-fulfilment-network-in-bid-to-speed-up-deliveries/",
-    "title": "Temu expands UK fulfilment network in bid to speed up deliveries",
-    "topic": "Fulfillment & Ops",
-    "gist": "Temu has partnered with UK logistics-tech firm Flox to give its sellers flexible, on-demand warehouse and fulfilment access across Britain, reducing dependence on direct shipping from China and enabling next-day delivery for some products. The move continues Temu's push to build a local-seller infrastructure that makes it more competitive with domestic e-commerce players on delivery speed.",
-    "date": "2026-12-11"
-  },
-  {
-    "url": "https://digiday.com/media-buying/the-stuff-works-wpps-cto-says-agentic-buying-is-now-a-commercial-problem-not-a-tech-one/",
-    "title": "‘The stuff works’: WPP’s CTO says agentic buying is now a commercial problem, not a tech one",
-    "topic": "Ad & Marketing",
-    "gist": "WPP's CTO says its AI-powered media buying agent is technically ready, but the main obstacles now are commercial — publishers and platforms need to change how they operate and what data they make available for agent-to-agent trading to work.",
-    "date": "2026-12-11"
-  },
-  {
-    "url": "https://www.retaildive.com/news/rh-blames-low-demand-on-housing-market-analysts-are-skeptical/877091/",
-    "title": "RH blames low demand on housing market. Analysts are skeptical.",
-    "topic": "Retail",
-    "gist": "RH reported a Q3 earnings miss and cut guidance more sharply than analysts expected, attributing weak demand to a sluggish housing market, though analysts questioned whether that explanation fully accounts for the shortfall.",
-    "date": "2026-12-11"
-  },
-  {
-    "url": "https://www.glossy.co/fashion/luxury/luxury-briefing-luxury-fashion-new-owners-frasers-marc-jacobs/",
-    "title": "Luxury Briefing: Luxury fashion’s new buyers are betting on a market in crisis",
-    "topic": "DTC & Brands",
-    "gist": "Retail group Frasers has reclassified its Premium Lifestyle division as Luxury following acquisitions of Harvey Nichols and The Webster, now operating 144 stores with £424.6M in revenue, though operating profit fell 40% year over year. New buyers like Frasers and G-III are betting on acquiring luxury fashion brands amid a market downturn, raising questions about scaling prestige without destroying brand desirability.",
-    "date": "2026-12-11"
-  },
-  {
-    "url": "https://www.retailgazette.co.uk/blog/2026/12/more-than-200-uk-shopping-centres-face-major-overhaul-as-demand-for-retail-space-shrinks/",
-    "title": "More than 200 UK shopping centres face major overhaul as demand for retail space shrinks",
-    "topic": "Retail",
-    "gist": "More than 200 of the UK's top 500 shopping centres need significant redevelopment, with around 40 facing demolition, as retail space demand shrinks and vacancy rates in town centres hit 15.4%. The gap is widening between struggling older centres and top-performing destinations that continue to attract institutional investment.",
-    "date": "2026-12-11"
-  },
-  {
     "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
     "title": "OpenAI reportedly sees major revenue slowdown",
     "topic": "AI & Tech",
@@ -502,5 +446,19 @@
     "topic": "Ad & Marketing",
     "gist": "Eight creator economy executives share predictions for 2027, pointing toward a shift away from pure engagement metrics and toward creativity and longer-form storytelling as the industry builds more mature infrastructure. The piece highlights less obvious bets shaping how brands approach creator marketing in the year ahead.",
     "date": "2026-12-25"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/",
+    "title": "A look back at the European unicorns of 2026",
+    "topic": "Macro",
+    "gist": "Atomico's State of European Tech report counted 57 new European unicorns in 2026, spanning sectors from cybersecurity and robotics to defense tech and fintech across more than a dozen countries.",
+    "date": "2026-12-26"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+    "title": "2026 was the year AI pace-quitting became a thing",
+    "topic": "AI & Tech",
+    "gist": "At least 16 researchers and engineers quit or were pushed out of leading AI labs in 2026, most citing concerns that competitive pressure is causing labs to underinvest in safety as AI systems grow increasingly capable of recursive self-improvement.",
+    "date": "2026-12-26"
   }
 ]
