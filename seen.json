@@ -1,26 +1,5 @@
 [
   {
-    "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
-    "title": "OpenAI reportedly sees major revenue slowdown",
-    "topic": "AI & Tech",
-    "gist": "OpenAI missed most revenue targets in November, with enterprise sales falling 42% short of goals and overall corporate customer growth slowing to 1% month-over-month, following a period of rapid expansion earlier in 2025.",
-    "date": "2026-12-12"
-  },
-  {
-    "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
-    "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
-    "topic": "Fulfillment & Ops",
-    "gist": "Hyprlabs has unveiled Roobot, a shape-shifting last-mile delivery robot that charges restaurants a flat 10% platform fee and customers nothing, claiming each delivery costs the company about 20 cents; a 40-unit pilot is planned for a U.S. city in 2026.",
-    "date": "2026-12-12"
-  },
-  {
-    "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
-    "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
-    "topic": "AI & Tech",
-    "gist": "Two former safety employees from Anthropic and OpenAI have joined AI policy nonprofit Encode to push for legislation that would impose hard limits on recursive self-improvement and require mandatory third-party safety evaluators inside AI labs.",
-    "date": "2026-12-12"
-  },
-  {
     "url": "https://www.practicalecommerce.com/ecommerces-bot-traffic-dilemma",
     "title": "Ecommerce’s Bot Traffic Dilemma",
     "topic": "AI & Tech",
@@ -460,5 +439,19 @@
     "topic": "AI & Tech",
     "gist": "At least 16 researchers and engineers quit or were pushed out of leading AI labs in 2026, most citing concerns that competitive pressure is causing labs to underinvest in safety as AI systems grow increasingly capable of recursive self-improvement.",
     "date": "2026-12-26"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/26/its-a-tough-time-for-influencers/",
+    "title": "It’s a tough time for influencers",
+    "topic": "Ad & Marketing",
+    "gist": "Influencers with 100K–500K followers are being squeezed as brand budgets shift toward platforms rather than creators, with some reporting double the partnerships but half the income compared to 2023.",
+    "date": "2026-12-27"
+  },
+  {
+    "url": "https://www.nippon.com/en/articles/-/58275",
+    "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+    "topic": "AI & Tech",
+    "gist": "Japanese dictionary publisher Sanseidō named 'gyurareru' — internet slang for being made obsolete by AI — its word of the year for 2026, reflecting widespread anxiety about AI displacement in everyday Japanese culture.",
+    "date": "2026-12-27"
   }
 ]
