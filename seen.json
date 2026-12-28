@@ -1,26 +1,5 @@
 [
   {
-    "url": "https://www.practicalecommerce.com/ecommerces-bot-traffic-dilemma",
-    "title": "Ecommerce’s Bot Traffic Dilemma",
-    "topic": "AI & Tech",
-    "gist": "As AI shopping agents begin to browse, add to cart, and complete purchases autonomously, e-commerce merchants face a new challenge: distinguishing between fraudulent bots and legitimate AI agents that represent real sales opportunities. New identity and trust protocols from Experian, Visa, and Cloudflare are emerging to help merchants verify agent identity, but experts warn that identity alone is insufficient — merchants also need to evaluate agent behavior.",
-    "date": "2026-12-13"
-  },
-  {
-    "url": "https://azure.status.microsoft/en-us/status",
-    "title": "Global Azure Outage",
-    "topic": "AI & Tech",
-    "gist": "Microsoft Azure experienced a global outage, as indicated by its status page.",
-    "date": "2026-12-13"
-  },
-  {
-    "url": "https://www.air.security/blog-posts/ai-hulud",
-    "title": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
-    "topic": "AI & Tech",
-    "gist": "A live supply-chain attack called AI Hulud is poisoning AI agent configuration files (for Claude, Gemini, Cursor, VS Code) inside GitHub repositories by using stolen tokens, deploying a credential-stealing payload that harvests cloud secrets, browser logins, and SSH keys across 400+ repositories in roughly 50 accounts. The campaign targets developers who use AI coding agents, not code packages, meaning the attack fires the moment an affected repository is opened in a supported agent.",
-    "date": "2026-12-13"
-  },
-  {
     "url": "https://www.retaildive.com/news/lululemon-turnaround-two-nike-vets/877338/",
     "title": "Lululemon’s turnaround is falling predominantly on two Nike vets. Can they get it right?",
     "topic": "Retail",
@@ -453,5 +432,33 @@
     "topic": "AI & Tech",
     "gist": "Japanese dictionary publisher Sanseidō named 'gyurareru' — internet slang for being made obsolete by AI — its word of the year for 2026, reflecting widespread anxiety about AI displacement in everyday Japanese culture.",
     "date": "2026-12-27"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/28/the-16-top-e-commerce-retail-marketing-advertising-entertainment-and-media-startups-from-disrupt-startup-battlefield/",
+    "title": "The 16 top e-commerce, retail, marketing, advertising, entertainment, and media startups from Disrupt Startup Battlefield",
+    "topic": "Retail",
+    "gist": "TechCrunch's Startup Battlefield 200 included several e-commerce and retail-adjacent startups, covering areas like AI search optimization for brands, virtual try-on from UGC, luxury goods authentication via chips, and physical ad attention measurement.",
+    "date": "2026-12-28"
+  },
+  {
+    "url": "https://www.glossy.co/fashion/fashion-retailers-discounting-full-price-sales-2026/",
+    "title": "How fashion retailers are breaking their discounting habit",
+    "topic": "Retail",
+    "gist": "Major fashion retailers including Asos, Aritzia, and Ssense significantly reduced the share of discounted merchandise in 2026, driven by tighter buying discipline, tariff pressures, and the rising cost of carrying excess inventory.",
+    "date": "2026-12-28"
+  },
+  {
+    "url": "https://www.glossy.co/beauty/in-2026-walmart-became-a-destination-for-beauty-shoppers/",
+    "title": "In 2026, Walmart became a destination for beauty shoppers",
+    "topic": "Retail",
+    "gist": "Walmart added over 100 new beauty brands in the past year, including premium and K-beauty labels, as part of a deliberate strategy to position itself as a destination for beauty shoppers rather than just a value-price retailer.",
+    "date": "2026-12-28"
+  },
+  {
+    "url": "https://www.modernretail.co/marketing/the-modern-retail-dictionary-2026-edition-the-real-meaning-behind-the-industrys-most-overused-buzzwords/",
+    "title": "The Modern Retail Dictionary, 2026 edition: The real meaning behind the industry’s most overused buzzwords",
+    "topic": "Retail",
+    "gist": "Modern Retail's 2026 buzzword dictionary translates the retail industry's most overused terms — including 'agentic commerce,' 'drop model,' and 'GLP-1 support' — into plain language reflecting the actual pressures brands faced this year.",
+    "date": "2026-12-28"
   }
 ]
