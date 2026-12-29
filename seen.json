@@ -460,5 +460,47 @@
     "topic": "Retail",
     "gist": "Modern Retail's 2026 buzzword dictionary translates the retail industry's most overused terms — including 'agentic commerce,' 'drop model,' and 'GLP-1 support' — into plain language reflecting the actual pressures brands faced this year.",
     "date": "2026-12-28"
+  },
+  {
+    "url": "https://www.practicalecommerce.com/ecommerce-gifting-lessons-from-kiwico",
+    "title": "Ecommerce Gifting Lessons from KiwiCo",
+    "topic": "Retail",
+    "gist": "KiwiCo's gifting experience illustrates how small personalization details — name on the box, flexible delivery options, printable stand-ins, and a dedicated FAQ page — reduce friction and increase perceived value for gift buyers.",
+    "date": "2026-12-29"
+  },
+  {
+    "url": "https://www.modernretail.co/operations/consumers-hate-ai-ads-what-if-they-cant-tell/",
+    "title": "Consumers hate AI ads. What if they can’t tell?",
+    "topic": "Ad & Marketing",
+    "gist": "While luxury brands like Dior and Prada are leaning into hand-crafted, anti-AI aesthetics, fashion tech startups are quietly using AI-generated imagery to cut photo production time in half and boost sales, raising questions about whether consumer AI aversion matters if shoppers can't detect it.",
+    "date": "2026-12-29"
+  },
+  {
+    "url": "https://www.glossy.co/beauty/how-mini-beauty-became-big-business/",
+    "title": "How mini beauty became big business",
+    "topic": "DTC & Brands",
+    "gist": "Mini-sized luxury beauty products are emerging as a serious retail category, with Beautyspace's Little Luxuries concept proving that offering trial-sized premium items at accessible price points can build a scalable brick-and-mortar business.",
+    "date": "2026-12-29"
+  },
+  {
+    "url": "https://www.glossy.co/fashion/biggest-fashion-luxury-controversies-2026/",
+    "title": "The 6 biggest fashion and luxury controversies of 2026",
+    "topic": "DTC & Brands",
+    "gist": "Fashion industry controversies in 2026 centered on gaps between brand identity and actual business practices, including Shein's acquisition of Everlane and a major fashion tech fraud conviction.",
+    "date": "2026-12-29"
+  },
+  {
+    "url": "https://www.glossy.co/fashion/how-uniqlo-grew-its-north-american-business-by-35-in-2026/",
+    "title": "How Uniqlo grew its North American business by 35% in 2026",
+    "topic": "Retail",
+    "gist": "Uniqlo grew its North American revenue 35% in 2026 to $2.3 billion, driven by budget-conscious millennials drawn to its price-to-value positioning, with its U.S. CEO targeting $6.3 billion in North American revenue going forward.",
+    "date": "2026-12-29"
+  },
+  {
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+    "title": "Anthropic removes Claude feature that silently scanned your devices",
+    "topic": "AI & Tech",
+    "gist": "Anthropic quietly ran an undisclosed device-scanning module in Claude Desktop for about two weeks, collecting hardware and activity data from under 10% of users under the guise of fraud prevention, before removing it after public backlash.",
+    "date": "2026-12-29"
   }
 ]
