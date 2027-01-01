@@ -1,75 +1,5 @@
 [
   {
-    "url": "https://www.nytimes.com/2026/12/17/business/tiktok-europe-fine-addictive-design.html",
-    "title": "TikTok Fined a Record $2B in Europe over 'Addictive Design'",
-    "topic": "Marketplaces",
-    "gist": "TikTok has been fined a record $2 billion in Europe over its platform's addictive design features, marking a significant regulatory escalation against the app's engagement mechanics.",
-    "date": "2026-12-17"
-  },
-  {
-    "url": "https://stratechery.com/2026/an-interview-with-amazon-ceo-andy-jassy-about-ai-investment-and-agentic-commerce/",
-    "title": "An Interview With Amazon CEO Andy Jassy About AI Investment and Agentic Commerce",
-    "topic": "Marketplaces",
-    "gist": "Amazon CEO Andy Jassy discusses the origins of AWS, Amazon's COVID-era fulfillment overbuild (which he frames as a net positive), AI infrastructure spending plans of ~$220B in 2026, and his vision for agentic commerce — where he argues the best shopping agent will be the one built by the retailer the customer already uses, not a horizontal third-party agent.",
-    "date": "2026-12-17"
-  },
-  {
-    "url": "https://internetretailing.net/poundland-bought-out-of-administration-in-last-ditch-rescue-deal/",
-    "title": "Poundland bought out of administration in last-ditch rescue deal",
-    "topic": "Retail",
-    "gist": "UK discount chain Poundland has been rescued from administration by property investor Salim Patel, potentially saving over 10,000 jobs across roughly 600 stores, though experts warn the real work of rebuilding its supply chain and returning to profitability is just beginning.",
-    "date": "2026-12-17"
-  },
-  {
-    "url": "https://internetretailing.net/guest-comment-retail-medias-next-chapter-getting-the-foundations-right/",
-    "title": "GUEST COMMENT Retail media’s next chapter: getting the foundations right",
-    "topic": "Ad & Marketing",
-    "gist": "SMG's 2027 Commerce Media Trends report argues that retail media's next phase requires getting operational foundations right — connected planning across onsite, offsite, and in-store channels, incrementality measurement, and keeping ad volume from degrading the shopper experience.",
-    "date": "2026-12-17"
-  },
-  {
-    "url": "https://digiday.com/media/media-briefing-google-zero-ai-licensing-consolidation-2026-in-review/",
-    "title": "Media Briefing: Google Zero, AI licensing, consolidation – 2026 in review",
-    "topic": "Ad & Marketing",
-    "gist": "Digiday's 2026 year-in-review for media covers Google Zero (AI-driven traffic collapse), the decoupling of traffic from revenue, AI content licensing deals, and industry consolidation, though the full article is paywalled.",
-    "date": "2026-12-17"
-  },
-  {
-    "url": "https://www.glossy.co/fashion/fashion-briefing-how-lifestyle-products-and-apparel-are-helping-adidas-outshine-its-rivals/",
-    "title": "Fashion Briefing: How lifestyle products and apparel are helping Adidas outshine its rivals",
-    "topic": "DTC & Brands",
-    "gist": "Adidas has outperformed rivals Nike and Puma by leaning into lifestyle apparel and high-profile Originals collaborations (Pharrell Williams, Oasis, Grace Wales Bonner), while the other two top sneaker brands continue to struggle, though the full article is paywalled.",
-    "date": "2026-12-17"
-  },
-  {
-    "url": "https://modernretail.co.uk/why-taste-will-matter-more-than-choice-in-2027/",
-    "title": "Why taste will matter more than choice in 2027",
-    "topic": "Consumer Trends",
-    "gist": "Faire's UK GM argues that as online shopping becomes frictionless and AI-driven, independent retailers will win in 2027 by leaning into curation, human expertise, physical experience, and product provenance — positioning taste and storytelling as a competitive moat that algorithms can't replicate.",
-    "date": "2026-12-17"
-  },
-  {
-    "url": "https://modernretail.co.uk/31-of-ai-active-uk-shoppers-rely-on-brand-reputation-over-ais-summary/",
-    "title": "31% of AI-active UK shoppers rely on brand reputation over AI’s summary",
-    "topic": "Consumer Trends",
-    "gist": "Research from impact.com finds that 25% of AI-active UK shoppers say AI makes competing brands feel indistinguishable, yet 31% still rely on brand reputation over the AI summary, and after a successful AI-recommended purchase, 56% return to the AI tool first rather than seeking out the brand directly.",
-    "date": "2026-12-17"
-  },
-  {
-    "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
-    "title": "Bots have taken over the internet. The data confirms it",
-    "topic": "AI & Tech",
-    "gist": "Cloudflare's annual internet review finds that bots now account for more than 60% of HTTP requests for the first time, with AI training crawlers nearly overtaking traditional search crawlers in volume, while Claude's agents surpassed ChatGPT's in September and now account for ~50% of AI agent traffic.",
-    "date": "2026-12-17"
-  },
-  {
-    "url": "https://www.practicalecommerce.com/new-ecommerce-tools-december-16-2026",
-    "title": "New Ecommerce Tools: December 16, 2026",
-    "topic": "AI & Tech",
-    "gist": "This week's new e-commerce tool releases are dominated by agentic commerce infrastructure: Google enabling checkout from YouTube ads, AWS adding agent-native payments to Bedrock, Gladly launching a conversational AI shopping app for Shopify, and Botify introducing tools to replay AI agents' visits to retail sites to fix checkout blockers.",
-    "date": "2026-12-17"
-  },
-  {
     "url": "https://www.retaildive.com/news/nike-turnaround-running-into-trouble-q2-earnings-sales-declines/886265/",
     "title": "Nike’s turnaround may be running into more trouble",
     "topic": "Retail",
@@ -460,5 +390,40 @@
     "topic": "DTC & Brands",
     "gist": "Canadian fashion group Groupe Dynamite is reporting revenue well over $1 billion, driven by its Gen Z-focused brand Garage, which opened around 20 U.S. stores in 2026 and grew full-year revenue by over 25%. The company attributes staying culturally relevant to deliberate brand positioning rather than chasing trends.",
     "date": "2026-12-31"
+  },
+  {
+    "url": "https://www.glossy.co/beauty/exclusive-sephora-reveals-its-2027-birthday-rewards-see-which-products-made-the-cut/",
+    "title": "Exclusive: Sephora reveals its 2027 birthday rewards. See which products made the cut",
+    "topic": "Retail",
+    "gist": "Sephora announced its 2027 Beauty Insider birthday gift lineup, featuring products from brands like Glow Recipe and Caudalie plus a mystery drop, as the program marks its 20th anniversary with 46 million members.",
+    "date": "2027-01-01"
+  },
+  {
+    "url": "https://digiday.com/media/from-agent-ads-to-human-loyalty-publishers-make-their-2027-bold-calls/",
+    "title": "From agent ads to human loyalty: Publishers make their 2027 bold calls",
+    "topic": "Ad & Marketing",
+    "gist": "Publishing executives are making bold predictions for 2027, including AI companies becoming major media buyers and a growing premium on human editorial perspective and audience relationships.",
+    "date": "2027-01-01"
+  },
+  {
+    "url": "https://digiday.com/media-buying/why-indie-agencies-are-handing-over-their-operation-to-ai-agents/",
+    "title": "Why indie agencies are handing over their operation to AI agents",
+    "topic": "Ad & Marketing",
+    "gist": "Small and mid-size marketing agencies are deploying AI agents for media buying, QA, and reporting, with one agency saving 50 hours per month, though nearly all still require human approval before agent-driven media decisions go live.",
+    "date": "2027-01-01"
+  },
+  {
+    "url": "https://www.glossy.co/podcasts/glossy-podcast-from-ai-agents-to-live-shopping-heres-how-fashion-shopping-is-set-to-change-in-2027/",
+    "title": "Glossy Podcast: From AI agents to live shopping, here’s how fashion shopping is set to change in 2027",
+    "topic": "Consumer Trends",
+    "gist": "A Glossy podcast episode looks ahead to 2027 fashion shopping trends, highlighting live shopping's record-breaking 2026 run, new AI consumer tools, and resale becoming a mainstream apparel channel.",
+    "date": "2027-01-01"
+  },
+  {
+    "url": "https://spacexsi.com/news/grok-5",
+    "title": "Grok 5",
+    "topic": "AI & Tech",
+    "gist": "xAI launched Grok 5 in beta, a 1.8 trillion parameter model trained on 220,000 GPUs, claiming top scores on engineering and knowledge-work benchmarks at roughly half the cost of competing frontier models.",
+    "date": "2027-01-01"
   }
 ]
