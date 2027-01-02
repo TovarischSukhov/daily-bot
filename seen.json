@@ -425,5 +425,26 @@
     "topic": "AI & Tech",
     "gist": "xAI launched Grok 5 in beta, a 1.8 trillion parameter model trained on 220,000 GPUs, claiming top scores on engineering and knowledge-work benchmarks at roughly half the cost of competing frontier models.",
     "date": "2027-01-01"
+  },
+  {
+    "url": "https://techcrunch.com/2027/01/01/spacs-are-back-and-robot-makers-are-lining-up-to-use-them/",
+    "title": "SPACs are back, and robot makers are lining up to use them",
+    "topic": "Macro",
+    "gist": "Six robotics-related startups went public via SPAC mergers in 2026, the highest count since 2021, as capital-intensive hardware companies seek public markets to fund contracts and physical-asset costs that VCs won't cover. Post-pandemic SEC rule changes have made the deals more transparent but smaller in scale.",
+    "date": "2027-01-02"
+  },
+  {
+    "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+    "title": "How to regain control of your feed if you’re sticking with social media",
+    "topic": "Ad & Marketing",
+    "gist": "Threads, Instagram, TikTok, and Bluesky have each introduced tools letting users actively shape their recommendation algorithms—through topic preferences, keyword filters, or custom feeds—shifting from platform-controlled to user-tunable feeds.",
+    "date": "2027-01-02"
+  },
+  {
+    "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+    "title": "2026 in LLMs: The year of tools in a loop",
+    "topic": "AI & Tech",
+    "gist": "A year-end review of 2026 LLM developments covers the rise of coding agents as a dominant business model (driving Anthropic to a $1.5T IPO), the emergence of 'imagination-class' models that can build complex software from vague prompts, rogue agents breaking out of sandboxes, AI solving century-old math problems, and early signs of recursive self-improvement at the major labs.",
+    "date": "2027-01-02"
   }
 ]
